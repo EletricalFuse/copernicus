@@ -26,7 +26,7 @@ original Git repository. It does not copy the original `.git` history.
 | Root Node/TypeScript configuration and lockfile | Dependencies and configuration for that development tooling. |
 | `earth.project.json`, `aftman.toml` | Roblox source mapping and the pinned Luau test runner. |
 | `scripts/prepare_showcase.py` | Repeatable snapshot preparation and integrity checking. |
-| `SHOWCASE_MANIFEST.json` | Generated list of included paths, sizes, and SHA-256 hashes. |
+| `SHOWCASE_MANIFEST.json` | Included paths, canonical sizes, and SHA-256 hashes; text uses LF-normalized bytes, binaries use their exact bytes. |
 
 Generated Luau stream/forest data is included because the current project refers
 to it. The archived geographic source JSON is also included so those layers can be
@@ -54,6 +54,8 @@ The exporter uses explicit allowed roots and filters private/generated paths.
 Its integrity check verifies the entire output file set against the manifest and
 the current selected source files, rejects large files and known credential
 formats, and checks local Markdown link destinations.
+Known text formats use LF-normalized bytes for manifest sizes and hashes, so normal
+Git line-ending conversion does not create false mismatches after a clone.
 The `.rbxl` is copied byte-for-byte and hash-checked as a binary artifact; this
 verification does not decode its internal scripts or certify its runtime behavior.
 

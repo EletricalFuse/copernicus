@@ -28,10 +28,12 @@ python scripts/prepare_showcase.py --output .publication/copernicus-revision-2
 python scripts/prepare_showcase.py --output .publication/copernicus-revision-2 --check
 ```
 
-The generated manifest records relative paths, sizes, and SHA-256 hashes, without
-embedding a local username or absolute source path. `--check` also detects changes
-to the selected working files since export. The output's `.git` metadata is
-ignored by verification if Git is initialized later.
+The schema-2 manifest records relative paths, sizes, and SHA-256 hashes without
+embedding a local username or absolute source path. Known text formats are measured
+and hashed after normalizing CRLF to LF, so Git's line-ending conversion does not
+invalidate them. Binary files, including PNGs and the `.rbxl`, are hashed exactly.
+`--check` also detects content changes to the selected working files since export.
+The output's `.git` metadata is ignored by verification if Git is initialized later.
 
 ## Presentation review
 

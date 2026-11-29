@@ -41,6 +41,7 @@ TEXT_EXTENSIONS = {
     ".md", ".luau", ".lua", ".ts", ".js", ".mjs", ".json", ".jsonc",
     ".py", ".ps1", ".toml", ".txt", ".rbxmx", ".obj", ".mtl", ".svg",
 }
+TEXT_FILENAMES = {"LICENSE", "Dockerfile", ".gitignore", ".dockerignore", ".gitattributes"}
 SECRET_PATTERNS = (
     re.compile(rb"github_pat_[A-Za-z0-9_]{20,}"),
     re.compile(rb"gh[pousr]_[A-Za-z0-9]{30,}"),
@@ -83,6 +84,11 @@ def selected_files() -> dict[str, Path]:
 
 def record(path: Path) -> dict[str, int | str]:
     content = path.read_bytes()
+    # Git normalizes text when committing and may restore platform-specific line
+    # endings on checkout. Record canonical text bytes so hashes survive a clone.
+    # Binary files, including the Studio place and screenshots, stay byte-exact.
+    if path.suffix.lower() in TEXT_EXTENSIONS or path.name in TEXT_FILENAMES:
+        content = content.replace(b"\r\n", b"\n")
     return {"bytes": len(content), "sha256": hashlib.sha256(content).hexdigest()}
 
 
@@ -122,7 +128,8 @@ def verify(output: Path, source_files: dict[str, Path]) -> dict:
     require(manifest_path.is_file(), "No showcase manifest found at the selected output")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     expected = manifest["files"]
-    require(manifest["schema"] == 1, "Unsupported showcase manifest schema")
+    require(manifest["schema"] == 2 and manifest.get("hash_format") == "sha256-lf-text",
+            "Unsupported manifest schema; prepare a fresh output with this exporter")
     require(set(expected) == set(source_files), "Source selection changed; prepare a fresh output folder")
     actual: dict[str, Path] = {}
     for folder, dirs, files in os.walk(output, followlinks=False):
@@ -186,7 +193,8 @@ def main() -> None:
             shutil.copy2(source, destination)
             records[name] = record(destination)
         manifest = {
-            "schema": 1,
+            "schema": 2,
+            "hash_format": "sha256-lf-text",
             "project": "Copernicus paused prototype showcase",
             "file_count": len(records),
             "total_bytes": sum(item["bytes"] for item in records.values()),
@@ -197,7 +205,7 @@ def main() -> None:
     print(f"Verified {manifest['file_count']} selected files "
           f"({manifest['total_bytes'] / 1024 / 1024:.2f} MiB), plus {MANIFEST}.")
     print(f"Output: {output}")
-    print("Checked hashes, full file selection, known credential formats, Markdown links, and Roblox paths.")
+    print("Checked LF-normalized text hashes, exact binary hashes, file selection, credential formats, links, and Roblox paths.")
     print("No Git staging, commits, pushes, or deployments performed.")
 
 
