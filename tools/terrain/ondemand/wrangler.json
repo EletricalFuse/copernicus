@@ -1,0 +1,56 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "copernicus-terrain-ondemand",
+	"main": "src/index.js",
+	"compatibility_date": "2026-09-16",
+	"workers_dev": true,
+	"preview_urls": false,
+	"observability": {
+		"enabled": true,
+		"logs": {
+			"invocation_logs": false
+		}
+	},
+	"limits": {
+		"cpu_ms": 30000
+	},
+	"r2_buckets": [
+		{
+			"binding": "DATA",
+			"bucket_name": "copernicus-terrain-cache-v2"
+		},
+		{
+			"bucket_name": "copernicus-terrain-cache-v2",
+			"binding": "copernicus_terrain_cache_v2"
+		}
+	],
+	"durable_objects": {
+		"bindings": [
+			{
+				"name": "JOBS",
+				"class_name": "TerrainJobs"
+			},
+			{
+				"name": "PROCESSOR",
+				"class_name": "ElevationProcessor"
+			}
+		]
+	},
+	"migrations": [
+		{
+			"tag": "v1",
+			"new_sqlite_classes": [
+				"TerrainJobs",
+				"ElevationProcessor"
+			]
+		}
+	],
+	"containers": [
+		{
+			"class_name": "ElevationProcessor",
+			"image": "./Dockerfile",
+			"instance_type": "basic",
+			"max_instances": 1
+		}
+	]
+}

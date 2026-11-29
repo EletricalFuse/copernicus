@@ -1,0 +1,33 @@
+{
+  "source": "USGS National Map 3D Elevation Program (3DEP)",
+  "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+  "requestUrl": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=json&bbox=-121.7731071531897%2C46.843541425979836%2C-121.7474928468103%2C46.86105857402016&bboxSR=4326&imageSR=4326&size=65%2C65&format=tiff&pixelType=F32&compression=None&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&adjustAspectRatio=false",
+  "retrievedUtc": "2026-09-14T14:17:05.411088+00:00",
+  "sha256": "622063affecc4e5d650648d995c197e7f7255255f575e04750aa039996f29218",
+  "export": {
+    "href": "https://elevation.nationalmap.gov/arcgis/rest/directories/elevation_output/3DEPElevation_ImageServer/_ags_7e8dbd0d_7067_46a0_8d29_84d73bedd4a4.tif",
+    "width": 65,
+    "height": 65,
+    "extent": {
+      "xmin": -121.7731071531897,
+      "ymin": 46.843541425979836,
+      "xmax": -121.7474928468103,
+      "ymax": 46.86105857402016,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      }
+    },
+    "scale": 0
+  },
+  "latitude": 46.8523,
+  "longitude": -121.7603,
+  "radiusMeters": 960,
+  "sampleSpacingMeters": 30,
+  "earthRadiusMeters": 6378137,
+  "projection": "Local spherical equirectangular, X east / Z south; regional approximation only",
+  "elevationUnits": "meters, source service vertical reference retained",
+  "resampling": "Bilinear export; output spacing is not a claim of native source accuracy",
+  "minElevationMeters": 3658.78125,
+  "maxElevationMeters": 4388.00439453125
+}

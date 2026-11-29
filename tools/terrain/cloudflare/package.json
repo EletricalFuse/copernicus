@@ -1,0 +1,17 @@
+{
+  "name": "copernicus-elevation-endpoint",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "export": "python ../export_cloudflare.py",
+    "check": "python ../export_cloudflare.py --check",
+    "test": "python ../test_cloudflare_export.py",
+    "dev": "npm run export && wrangler dev --local --ip 127.0.0.1 --port 8792",
+    "dry-run": "npm run check && wrangler deploy --dry-run --outdir ../../../dist/earth-cloudflare-dry-run",
+    "login": "wrangler login",
+    "deploy": "npm run check && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.131.2"
+  }
+}

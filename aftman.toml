@@ -1,0 +1,5 @@
+# This file lists Roblox/Luau tools for this workspace.
+# Install them with: aftman install
+
+[tools]
+lune = "lune-org/lune@0.10.4"

@@ -1,0 +1,22 @@
+{
+  "report": "benchmark-results/20261009-202738-de059228-caf7-467e-8418-f6ef50a0f0e3.json",
+  "success": true,
+  "scope": "Bounded persistent foliage lifecycle smoke test, followed by normal streaming regression",
+  "persistentTrees": 14035,
+  "persistentMeshes": 262,
+  "sourceModels": 0,
+  "movementKeptMeshes": true,
+  "resumePassed": true,
+  "disableCleared": true,
+  "stressFailures": 0,
+  "triangles": 1485120,
+  "sourceVertices": 4007563,
+  "performanceComparable": false,
+  "visualValidation": "not performed",
+  "limitations": [
+    "Background-throttled Studio; not the hardware-limit accumulation test.",
+    "Incremental generation implemented/tested with incomplete-world fixtures; this engine run did not record pre-world-ready tree counts.",
+    "Final revision adds selection-epoch/serial-worker guards and anchors the test character during displacement; focused regressions validate those guards.",
+    "No default production streaming policy or memory savings claim."
+  ]
+}

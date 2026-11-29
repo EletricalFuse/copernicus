@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "copernicus-elevation-test",
+  "compatibility_date": "2026-09-14",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../../../dist/earth-cloudflare-packs/assets",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

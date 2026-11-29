@@ -1,0 +1,36 @@
+{
+  "report": "20261008-195236-4b793ebb-9c82-4081-8ac8-9db5fd12c7e5.json",
+  "functionalPass": true,
+  "visualValidation": "Pending user inspection of published 4/8-cell captures",
+  "performanceComparable": false,
+  "performanceReason": "All four phases reported unknown focus and approximately 15 FPS; do not infer renderer speed differences.",
+  "memoryCaveat": "Client session totals include retained reference trees and cached meshes; not production memory savings",
+  "clientMessages": 0,
+  "serverMessages": 0,
+  "captures": [
+    {
+      "cells": 4,
+      "trees": 280,
+      "meshes": 5,
+      "staticMeshes": 5,
+      "triangles": 28834,
+      "vertices": 77598,
+      "largestMeshTriangles": 11106,
+      "largestMeshVertices": 29929,
+      "buildSeconds": 1.8956851999973878,
+      "sessionMemoryPeakMb": 6562.65625
+    },
+    {
+      "cells": 8,
+      "trees": 514,
+      "meshes": 10,
+      "staticMeshes": 10,
+      "triangles": 54236,
+      "vertices": 146237,
+      "largestMeshTriangles": 11106,
+      "largestMeshVertices": 29929,
+      "buildSeconds": 3.708224500005599,
+      "sessionMemoryPeakMb": 6607.63671875
+    }
+  ]
+}

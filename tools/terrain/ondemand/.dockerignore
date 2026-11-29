@@ -1,0 +1,5 @@
+*
+!Dockerfile
+!processor/
+!processor/*.py
+!processor/requirements.txt

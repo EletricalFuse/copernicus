@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+.secrets/
+__pycache__/
+processor/__pycache__/

@@ -1,0 +1,22 @@
+{
+  "report": "benchmark-results/20261009-175509-032db43a-aff0-42dc-aceb-821ba7d23931.json",
+  "success": true,
+  "scope": "bounded streaming, camera turn, cached return and disable",
+  "returnDelaySeconds": 1.5145868999825325,
+  "reusedOriginalCells": 12,
+  "removedCellsAfterTurn": 12,
+  "disableRestoredTrees": true,
+  "meshFailures": 0,
+  "selectionCacheHits": 1,
+  "meshCacheHits": 32,
+  "cacheClearedAfterDisable": true,
+  "clientMessages": [],
+  "serverMessages": [],
+  "performanceComparable": false,
+  "visualValidation": "not performed",
+  "limitations": [
+    "Background-throttled Studio functional validation, not a renderer performance comparison.",
+    "Camera return at the same player position; published walking into new or previously culled zones remains to be verified.",
+    "Active rollout remains 32 cells / 4096 crowns. Nearby and edge trees intentionally remain individual Outer models."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "reason": "Studio render throttling was active during measurement; renderer speed cannot be compared reliably.",
+  "jobId": "cb470bfb-88b1-44f6-a816-d62946fa7fd0",
+  "functionalTestPassed": true,
+  "performanceComparable": false,
+  "throttleEvidence": [
+    "2026-10-08T21:29:05.114Z,2.114533,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)",
+    "2026-10-08T21:29:16.849Z,13.849637,005c,6,Info [FLog::RenderSchedulerState] Popping throttle render state (count 0)",
+    "2026-10-08T21:29:39.213Z,36.213360,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)",
+    "2026-10-08T21:29:43.073Z,40.073822,005c,6,Info [FLog::RenderSchedulerState] Popping throttle render state (count 0)",
+    "2026-10-08T21:29:44.827Z,41.827431,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)",
+    "2026-10-08T21:29:47.955Z,44.955528,005c,6,Info [FLog::RenderSchedulerState] Popping throttle render state (count 0)",
+    "2026-10-08T21:30:15.362Z,72.362335,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)",
+    "2026-10-08T21:31:09.423Z,126.423141,005c,6,Info [FLog::RenderSchedulerState] Popping throttle render state (count 0)",
+    "2026-10-08T21:31:16.153Z,133.153458,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)",
+    "2026-10-08T21:31:25.415Z,142.415588,005c,6,Info [FLog::RenderSchedulerState] Popping throttle render state (count 0)",
+    "2026-10-08T21:31:57.623Z,174.623993,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)",
+    "2026-10-08T21:36:00.803Z,417.803070,005c,6,Info [FLog::RenderSchedulerState] Popping throttle render state (count 0)",
+    "2026-10-08T21:36:05.826Z,422.826172,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)",
+    "2026-10-08T21:36:32.413Z,449.413483,005c,6,Info [FLog::RenderSchedulerState] Popping throttle render state (count 0)",
+    "2026-10-08T21:36:34.343Z,451.343658,005c,6,Info [FLog::RenderSchedulerState] Pushing throttle render state (count 1)"
+  ],
+  "visualValidation": "not performed"
+}

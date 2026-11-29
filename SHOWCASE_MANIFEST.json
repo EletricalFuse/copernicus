@@ -1,0 +1,2660 @@
+{
+  "schema": 1,
+  "project": "Copernicus paused prototype showcase",
+  "file_count": 663,
+  "total_bytes": 74472743,
+  "files": {
+    ".eslintrc.json": {
+      "bytes": 498,
+      "sha256": "5490940fe42e8c70c8f573bf5d096dd7b5b1b8d01040c3e991292f658d73be1a"
+    },
+    ".gitattributes": {
+      "bytes": 125,
+      "sha256": "8248a263f49a161c52f1405df0d88dd8ea46d80266ece63a1d4d9eb4831988e5"
+    },
+    ".gitignore": {
+      "bytes": 1158,
+      "sha256": "ae732fa9abd5990bc50cbce0c3b2ebe078892c2f99702a81091f5fec89afaf13"
+    },
+    "LICENSE": {
+      "bytes": 1075,
+      "sha256": "e7ac62505705a2b8b85d12759cccb24bb0d73128f368129645a65ba827dfa18f"
+    },
+    "README.md": {
+      "bytes": 9375,
+      "sha256": "3f17e3c2649ef2fef16375b71fd44ee7bf96aa14a9a53aa81d30dbc34fa0efe1"
+    },
+    "ReplicatedStorage/EarthShared/AppearanceData.luau": {
+      "bytes": 2494,
+      "sha256": "e47671dd3713ce2752c974034ddd7e3418578073a6f94f0a8a468e46b788a3cb"
+    },
+    "ReplicatedStorage/EarthShared/AppearanceRules.luau": {
+      "bytes": 1123,
+      "sha256": "d5d4c5df44e38c6197d1cc5a203ca5670f911f6244796b0f7b93acbf8d8c0055"
+    },
+    "ReplicatedStorage/EarthShared/BenchmarkStats.luau": {
+      "bytes": 464,
+      "sha256": "8f207834ea2b10925d0075432d83a0d5fb89a513dd950f0807b3e46eff5fcbff"
+    },
+    "ReplicatedStorage/EarthShared/BiomeRules.luau": {
+      "bytes": 848,
+      "sha256": "b4af347a279e51646571826e6024fdec76811df221380418ed9f59aa403f642c"
+    },
+    "ReplicatedStorage/EarthShared/Config.luau": {
+      "bytes": 10357,
+      "sha256": "f31b8f42ce22d9674868e9d3a8cd650de78775fec2656f27d53e7ad3f606d989"
+    },
+    "ReplicatedStorage/EarthShared/ConstrainedTriangulator.luau": {
+      "bytes": 5730,
+      "sha256": "fbb3ff0a78a3cc6985e7b0ea5a4c3fc9083bfd9c3813b39f4a09f9013016728f"
+    },
+    "ReplicatedStorage/EarthShared/FoliageGrounding.luau": {
+      "bytes": 3825,
+      "sha256": "9d3907c65cfebe2bf6edd79a7d35ca8765a6e25b0b17cb243868521bb8c2c931"
+    },
+    "ReplicatedStorage/EarthShared/FoliagePlacement.luau": {
+      "bytes": 12949,
+      "sha256": "a9c13bd285559ecf3c044afcc038c845d963e2a20481f6dfe518d83671b4394b"
+    },
+    "ReplicatedStorage/EarthShared/FoliageTransport.luau": {
+      "bytes": 3010,
+      "sha256": "9b8cc4c429c47d2836307a27a40ecbcdf231efb227a9caa5ba3efc4983d07e83"
+    },
+    "ReplicatedStorage/EarthShared/ForestPatch.luau": {
+      "bytes": 2695,
+      "sha256": "d4b70d9b0bfcb14af97f4f9b52ebe5a40b30d1551b1af973b78b4ef18d72619f"
+    },
+    "ReplicatedStorage/EarthShared/ForestPatchData.luau": {
+      "bytes": 3704,
+      "sha256": "32b973116db23fe013371f1d7b7e88fc238491357069767785c7c1b82ef2885c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegion.luau": {
+      "bytes": 6661,
+      "sha256": "d9cc69d23b4f0091ed732ed98b30300aab43339476447357b6970c3900064fce"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionData.luau": {
+      "bytes": 18416,
+      "sha256": "da1b5ebd18e53a90083df966d4e872b7d01d149b3227f5501e7b692bbd90262f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile1.luau": {
+      "bytes": 3752,
+      "sha256": "15f40ff468cbfcd42113df10c189573893925fe1dda5851b6a68002a5f49c21f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile10.luau": {
+      "bytes": 13813,
+      "sha256": "6d3762e7021dd1f27efcf535dfdb67342cf404a09a9bda7e552af909e140f892"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile100.luau": {
+      "bytes": 2502,
+      "sha256": "4081e423b92f8fc2b849f5424d1efb0627746720d47e5cc43022e6584686a2fb"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile101.luau": {
+      "bytes": 16393,
+      "sha256": "a925bed6aa272f4c93c4d92d92fd5701665e33c47bfbbde0e66d630f034d7180"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile102.luau": {
+      "bytes": 33908,
+      "sha256": "3c069c80d606d03ab66cfd8db7d14abd38ea2acab8cb4d2c97da29be645e107b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile103.luau": {
+      "bytes": 28635,
+      "sha256": "ec77c19592d8a235eba6acfb5252b113856554f1f2a1563ea3a76a48917469b9"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile104.luau": {
+      "bytes": 21743,
+      "sha256": "2bebbdd0ede80fba07352741bc89fb233afc9bfc2934cd82d864083847dbea8d"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile105.luau": {
+      "bytes": 11066,
+      "sha256": "0dd4950657214459667c46b4ab5f181acd8c3830090ff01807a519a717e09c5a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile106.luau": {
+      "bytes": 11054,
+      "sha256": "ef696ff2400b2b336a821069a3f24db12ea499e1b9ac1aaf2663ba737b86dc3d"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile107.luau": {
+      "bytes": 27133,
+      "sha256": "08d5aef544a234353be28d539cdd900990d8a8a9d1e9a398011389157b121d4a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile108.luau": {
+      "bytes": 31105,
+      "sha256": "dfc2ce589f8faf284ec1f2833ab7188681e780d7af4a923e9a10c31b45270885"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile109.luau": {
+      "bytes": 4078,
+      "sha256": "3850cc3ce2a7ee957d59c3dfb046c5c07ba9479e44008b8025c3221503b37ae3"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile11.luau": {
+      "bytes": 2223,
+      "sha256": "777c0d386eb7ebb02b62969627741dbb1da12ea9e37c4813b7428c3948037b11"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile110.luau": {
+      "bytes": 1229,
+      "sha256": "dd291fb74dd05fe70550e51ff8daa513f4db42437c94af293da07f048e5be6ac"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile111.luau": {
+      "bytes": 26674,
+      "sha256": "0237d0f0cebdbbec6e9a29007b3803af8c57ef82edb0f84edbf7ed80d942f74a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile112.luau": {
+      "bytes": 11783,
+      "sha256": "8d18804e363a94e420e0f78d11485c11f9f71741aac581a3b3a7df506e582943"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile113.luau": {
+      "bytes": 3298,
+      "sha256": "116f12a23dfe3011b32800a68bb1a659578c3210655581af5c629e64cae62291"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile114.luau": {
+      "bytes": 429,
+      "sha256": "1b5b277dd9adb6be12e74d74df02c8b09a2a01d60dfe7889e10c197127235eaa"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile115.luau": {
+      "bytes": 518,
+      "sha256": "2d07af6d01bd370953b12798ddd46807b301df7791c81659f44047c397fae101"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile116.luau": {
+      "bytes": 12358,
+      "sha256": "81be031a9f94b41fdafcc3a4662130374a7c056e82d22f1f47fef412ea5805f8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile117.luau": {
+      "bytes": 16897,
+      "sha256": "e1ba76779e838ea524860bb091163ac8b451b86a17f17e887fa8edbecf09cd87"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile118.luau": {
+      "bytes": 454,
+      "sha256": "4098dd792975f6c9f35f547006e8446a2be9c60988f705e9463e90f744be5f02"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile119.luau": {
+      "bytes": 3201,
+      "sha256": "94d0d19bf1bd0c907ffbcedf1ec00bc9c3dcba54777f45a4234ec1be12713951"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile12.luau": {
+      "bytes": 15091,
+      "sha256": "1855f9a9ae4a4c3e8afcf1c6258c54423938fad6c5936f05570a8f1fae5dfd1e"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile120.luau": {
+      "bytes": 20312,
+      "sha256": "37f8730b5695908e68749b4a232cc8554ec1159a825d3f812e4eafc885e3559f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile121.luau": {
+      "bytes": 19416,
+      "sha256": "0fb87464d89d79a42c8e32d9455cff0766b9aa094062004aab2b9fd19e6ea92a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile122.luau": {
+      "bytes": 18141,
+      "sha256": "00a302dcb8bc4c25d36a780c204f3e2aafece0d2984762d22a276398420426ed"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile123.luau": {
+      "bytes": 35250,
+      "sha256": "04ace7522eca6e0a9fe10a6b9cf9a3c8cbedd508704325502730f2e1a3f739e8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile124.luau": {
+      "bytes": 11810,
+      "sha256": "76803c3a89248ba308d816861d9925dc0e85c7326069b4c016d542f77c27e9f8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile125.luau": {
+      "bytes": 207,
+      "sha256": "66cb66ec2fcd8ddd7c409d1e309a5f5299de4f8a6e4af79b73f25a0a45b30640"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile126.luau": {
+      "bytes": 10477,
+      "sha256": "803c0ba30bdad9083b557670f03e25b5f68ed0ed0da8b9fe21aeafc3c62adf0d"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile127.luau": {
+      "bytes": 23797,
+      "sha256": "67f0c21bfe37d448fdb70d3ba778188c05e206ed04ac8b508ca2697b63f03dd1"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile128.luau": {
+      "bytes": 2837,
+      "sha256": "82b8b0871ef74a5035abf38bad6a1e583cbaca7c5688357a25cdf8ebcad79333"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile129.luau": {
+      "bytes": 9247,
+      "sha256": "ed1fe2c60527381f9cac313a2129c11f69571576950b43deb9a7e4d68e47ec77"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile13.luau": {
+      "bytes": 10489,
+      "sha256": "e891b0e20155b2ee75f2df532f233ed99c4ceb4c468dd5e7737e5e6445cafceb"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile130.luau": {
+      "bytes": 40011,
+      "sha256": "a0253ba40dec909de582b3f615bd08b355c439c95e3e3d67b2bdac34da2bd823"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile131.luau": {
+      "bytes": 44597,
+      "sha256": "3f0f5f13c60b05e79f4b3f22923f9f203133d8d29eef6f63f57780bb67a1aefb"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile132.luau": {
+      "bytes": 14678,
+      "sha256": "c9316f88d76a747062c29fc038dc76b64271bc99d645ecaa473969fc7a248ad3"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile133.luau": {
+      "bytes": 9832,
+      "sha256": "851d762b2b638d3bec8efb32801e84f2ee5390a5c5777e219df3b059f04f5459"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile134.luau": {
+      "bytes": 7020,
+      "sha256": "5b88683bdf6c73fa254e42b11bdba4bd910a326e2912639252589364d0bbb0fb"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile135.luau": {
+      "bytes": 2139,
+      "sha256": "804378c6e8b03afa7503f1dbbd68d807bf491fba72fd1d681b92a0118712d3b1"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile136.luau": {
+      "bytes": 4952,
+      "sha256": "5cd4b61016cb303c450a6ab3a3e5624ae012968cbd89d4eed781d7b7a5cea773"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile137.luau": {
+      "bytes": 36435,
+      "sha256": "7beecaddea50651be3b861acb91168f212fe2ed4b43db44c47f7ea7e0171812c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile138.luau": {
+      "bytes": 36065,
+      "sha256": "92431e4c3d132327c25d1d58f0cdc6fa71ab11079182ae76cb0863f106aae27a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile139.luau": {
+      "bytes": 28967,
+      "sha256": "72d9bcb5c9effbc2ff074b56ff76b7c8812724d5ce02c00ea448d12a019b7632"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile14.luau": {
+      "bytes": 9645,
+      "sha256": "6ef973209563621cf0d2f53cea16b47a327d166718487f61491f29f5f713bec8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile140.luau": {
+      "bytes": 5163,
+      "sha256": "9fca1367a687d4a99dcf43ad74dfa8978923e59984e9ca889bcf779a2df0d5c1"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile141.luau": {
+      "bytes": 31887,
+      "sha256": "565a8de9521e5cf33c016836c882c4483ceb8f8711c0470a7d1eb9ede1b59a73"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile142.luau": {
+      "bytes": 21108,
+      "sha256": "c07ae98a796c3702e5df6a7dc0f5443e0256effaf79a9dc048f5adba5b51a637"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile143.luau": {
+      "bytes": 784,
+      "sha256": "0695d7ed7f559f728692270bc9cd0e35a1e0889dd5a9b39065c6cc5c6632ff45"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile144.luau": {
+      "bytes": 7086,
+      "sha256": "8d0c5a664c2d56b080861275fbd9609cd3c76872b0cf78b1ff9f584859d81600"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile145.luau": {
+      "bytes": 8355,
+      "sha256": "d7a3b165037a5d4d6e37c657411e5fa202c8136f2d344d8e4bc8dcdd13f05140"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile146.luau": {
+      "bytes": 28977,
+      "sha256": "fd73c3cdf56c8fa74db2bd9a28a39bfcdbdd69e42987732d55543fe529ea3696"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile147.luau": {
+      "bytes": 9817,
+      "sha256": "aec3f8a6d6e28c8c5dbee916ad2e3bd1ea53b62ae6ed3bb7596ad2a7b40f9f4c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile148.luau": {
+      "bytes": 2670,
+      "sha256": "5f091f53354c0eb5d899950d1a69af2aa76d4336c4410a6c06461d7fd690ed28"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile149.luau": {
+      "bytes": 3111,
+      "sha256": "7c046316bebab6ea03bef342f3bc8c05e0d6d48174b71633e4110c41ac224558"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile15.luau": {
+      "bytes": 1262,
+      "sha256": "80bfa0b3ae17fd5306ff77e7b280799ca5c18c8ea89947bc2b6dabc4d291cfb7"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile150.luau": {
+      "bytes": 6802,
+      "sha256": "afa8dc21d79987854ec65f5a022b0953e9b71b48747f43e33f87dbdd7de4ba88"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile151.luau": {
+      "bytes": 34371,
+      "sha256": "29c787eb769f27f219ff7801cf4d64465355087bd9450d839ec1f1512501c7b1"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile152.luau": {
+      "bytes": 35585,
+      "sha256": "ee73eae9012b14d820e354d6a6e136feb449b07d221c0cc19acd8a54a1c06206"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile153.luau": {
+      "bytes": 15719,
+      "sha256": "c7b8d35123298e851bb2a8da62edebc1d6889e4ce140ceb97820394befe0ec66"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile154.luau": {
+      "bytes": 27211,
+      "sha256": "f971629cef4aff1452e2796d5fdb7daad0adfe6e69c225472ed4fdc355347fb0"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile155.luau": {
+      "bytes": 19951,
+      "sha256": "5cd6435bef44296ec117f18cb378a765cf3c27ffc4049c40a41ab5090789087d"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile156.luau": {
+      "bytes": 12935,
+      "sha256": "c2b8c93fd449e60f16cd42ffee15afc8970eb9498c28eba5dadcb5f1b6837aac"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile157.luau": {
+      "bytes": 1997,
+      "sha256": "04215d9a130e31df5e62ab5dddcaf653d73fbb49e640ceab99b4d44cbb96e33a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile158.luau": {
+      "bytes": 8634,
+      "sha256": "c79e4a18e1ce5b2d0fde278bfa3f74acef1a3684c8070b2b2b6241ac3d596a48"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile159.luau": {
+      "bytes": 2346,
+      "sha256": "1299b16883309902ca66fe5cac7e7e4608174d497123726995fbf86dbf0f114a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile16.luau": {
+      "bytes": 7626,
+      "sha256": "ba47e1c55f1228b03f0ab45727fde3847d24eba1d6533b08d17489932fa6ea1b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile160.luau": {
+      "bytes": 17529,
+      "sha256": "6276e9d009683e350b46a0c74464adcf9fb28714b415c1125d1b58f982e7c802"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile161.luau": {
+      "bytes": 14052,
+      "sha256": "0b65aafba8a18dfa1b47973f77998f6ffa194ce992f2536c4f4265e8f1750580"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile162.luau": {
+      "bytes": 12272,
+      "sha256": "59cdb397a29c065f6936ef1a78ad219a7096ed6f5337ad22db90de295b6dc557"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile163.luau": {
+      "bytes": 35106,
+      "sha256": "6d07e55eb01919524f5693300b54618583570c24e108981131ff47115314763c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile164.luau": {
+      "bytes": 2351,
+      "sha256": "6d9e48380114b64aa4277af0874edb55cd1c65e3488bca408aeefd98216d38af"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile165.luau": {
+      "bytes": 3149,
+      "sha256": "bd4cccdfe219041a27bb103f22667d7b0dfa0490ec0ba42b73a469348bc93e15"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile166.luau": {
+      "bytes": 25675,
+      "sha256": "e593a2402a67def3179c6789d40ff879b823b4d0834dfa575026b46b56677da8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile167.luau": {
+      "bytes": 16779,
+      "sha256": "2494b17bca5de25cfaebab841f06a8d6475391d525d08d01d633a846424e752c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile168.luau": {
+      "bytes": 17162,
+      "sha256": "af1da71bb76f77087a10de1813ef9f092e1659ff47419e3375670e71bac9c2d2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile169.luau": {
+      "bytes": 1440,
+      "sha256": "5dfbfcb81d68878810222bf706815b45b7d7c2bf1fd7a21df016ace9521189b8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile17.luau": {
+      "bytes": 16482,
+      "sha256": "cc04c3b33b98e30071717b82561f39fe96d0387a10d51634dda2751232d39d55"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile170.luau": {
+      "bytes": 6733,
+      "sha256": "4df1fa29ec60657189a4890c3f5b2e75d18b7576eb72fd9d7a91f83f51d36477"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile171.luau": {
+      "bytes": 4059,
+      "sha256": "feb3f7beb46ac6eb4bb2ac7fb50651f077d1349bad6e311b425c7f5fd1b599d2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile172.luau": {
+      "bytes": 27845,
+      "sha256": "c51e843d2aa9d44653d2db7b469d9576319ccea86c695efd29f8a94101a16bbc"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile173.luau": {
+      "bytes": 33589,
+      "sha256": "953d47e1130e2d9b7817d6505b496da49357956e95326bb929c50e2f696a22c8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile174.luau": {
+      "bytes": 33645,
+      "sha256": "430a3a84f2f663ac8d3499979eebf9819472e70f5bfd9f54cc0f6fdac8daf813"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile175.luau": {
+      "bytes": 8068,
+      "sha256": "f233adbaf7d58ff30b8bf2d5945e0bf77970c90dc1f5c2c88263f543767f198c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile176.luau": {
+      "bytes": 9568,
+      "sha256": "aa1312cfe2a9d8924c328e8d993a81b8f2bdcefba6e5fae5331cc75e029f5bc4"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile177.luau": {
+      "bytes": 27017,
+      "sha256": "62003551eaf507d855246aebff775890dadb47948d28411f91cca1d501d90a11"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile178.luau": {
+      "bytes": 757,
+      "sha256": "06d84dda6b10bd66e8fe7a8ea5184e06aabaddd81a15f755d97a167763935297"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile179.luau": {
+      "bytes": 6773,
+      "sha256": "cc5f9bb915797cf0f9b28c514e72870155c7aa240f9597494afe013bfdd99182"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile18.luau": {
+      "bytes": 31850,
+      "sha256": "53cb4c54df2c333acb61ca0261e71b7990a1b7e58d9c0e04283927ba2940b0b5"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile180.luau": {
+      "bytes": 11364,
+      "sha256": "8911a6f67400e2afae7006ac0cc0e62ea4872af5b0a19329fff0b621e2e1843a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile181.luau": {
+      "bytes": 19554,
+      "sha256": "68107e3aecd3fbac8590021a563d5c65d5ab1fe423840fd73306fe9b84653891"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile182.luau": {
+      "bytes": 15549,
+      "sha256": "98067329d671c779b7eb2e8702116bcc760e4c370c15f0f2ae98de9bbf9b1483"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile183.luau": {
+      "bytes": 21575,
+      "sha256": "152d93c92648addc75da1537502a8833b8e886ad1a2cc8619e467e87777e4d5e"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile184.luau": {
+      "bytes": 5997,
+      "sha256": "af98a1b045569d8687c8ee84d3e41d4895b80b1faabd78eb189531fb3755b0dd"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile185.luau": {
+      "bytes": 16749,
+      "sha256": "1cf8aede9379a65eda0fb7771d17b4de13585fffbb933209ce1622d29d6831f9"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile186.luau": {
+      "bytes": 12157,
+      "sha256": "28e0c0d6cb88e52eff76b24c86b438f99af44b10ccf88f0da00b2290567e7b28"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile187.luau": {
+      "bytes": 19601,
+      "sha256": "ccc8cd7d9d257b9b9078d2af83c3d87fd95c035cb05c5d4e2b22296af1baf19d"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile188.luau": {
+      "bytes": 8776,
+      "sha256": "1f2a3d5b4a4e118fa5c6a8fa17382d5ab0b79fb8c144475c2555f453b37029e7"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile189.luau": {
+      "bytes": 739,
+      "sha256": "bf204c9333e9e2078292602061eca98d76047e4b1eff842a694de504339da054"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile19.luau": {
+      "bytes": 19252,
+      "sha256": "f466e014924b50eaabe0147164fc4a9d5afcb20e587100bc0bb041d605d3ba63"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile190.luau": {
+      "bytes": 18483,
+      "sha256": "87dd1bd5aeb74c2f1a3ea74a03c93e01a2caddd5205939c0337d1d7fb077084b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile191.luau": {
+      "bytes": 1296,
+      "sha256": "9a6dce2b2ecab8a741acf701ee92096186296dafeca4a612601d3fb75ea65d8b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile192.luau": {
+      "bytes": 9652,
+      "sha256": "da402be839dbad0862e0f63d57633e0feca63d939eec300b77b849a9bca1c61a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile193.luau": {
+      "bytes": 10205,
+      "sha256": "a1a25758ee14c24feaa4da8e829b1363fce656bd1d24de6719ff04de7c6ad076"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile194.luau": {
+      "bytes": 6475,
+      "sha256": "8b4b1f0dc53be230923d28ca1b93e959c9b2070c6fe11977ee23e585dbe82db0"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile195.luau": {
+      "bytes": 3494,
+      "sha256": "a8e7980b4ac0c9d3026b2aa3874c5838072bdd765a684e913c48343f5062156f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile196.luau": {
+      "bytes": 12875,
+      "sha256": "3b1141c1f3c8c51b80c1b1f6e7fdb8ebac8263f9ab75b51ce1b049a4150ca691"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile197.luau": {
+      "bytes": 17645,
+      "sha256": "4d8ec68e1f8d3a9189251a9d28960966f7f6a6caa40a6d0c8d04a242faa3636e"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile198.luau": {
+      "bytes": 2285,
+      "sha256": "fde4bed9b7451ebdb753b4876cb5e4fbe21c4801d5c9292d542d1b1973cb78de"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile199.luau": {
+      "bytes": 16897,
+      "sha256": "5e27c06261fb180329afa391b4505f445b3575942283397d4c1527b91158b320"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile2.luau": {
+      "bytes": 3794,
+      "sha256": "310207d98496d6e8fd560b5f91992fe706beb76d97c3637c2dde5f500e93f69c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile20.luau": {
+      "bytes": 21751,
+      "sha256": "147483d4f6688ee81a9270eb8933fd83b849f184be95aa2c19159d0c9fed9425"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile200.luau": {
+      "bytes": 3240,
+      "sha256": "31b4719b4b769e3693223246e51c48946fade8879447dc787db3a2e384d5750f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile201.luau": {
+      "bytes": 13320,
+      "sha256": "457676bfb206487e3b0697360417744654f6ee4533c8219330578d5002b2004f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile202.luau": {
+      "bytes": 14122,
+      "sha256": "02c191f32d19ea25c19273b869ed4a5281467420e4921cabeb08b6e27d68f132"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile203.luau": {
+      "bytes": 18864,
+      "sha256": "c70c3948ea140cb9558d3dd930fc8a1c25b5c4f47d9497955c39929a9f17358b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile204.luau": {
+      "bytes": 782,
+      "sha256": "786e12729f0af573aeefbee82c7d8447b3ada07a91a798e0c047359d136d013d"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile205.luau": {
+      "bytes": 502,
+      "sha256": "e08d78782abc6fb3d8e2c705e83421a5a40d546e3f51eefa983a812418047185"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile206.luau": {
+      "bytes": 4432,
+      "sha256": "c595161276a9731301db6a44f48dd6c14c0e5eedb7289065c882ab278a81e0fa"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile207.luau": {
+      "bytes": 10900,
+      "sha256": "c2c1c32c16888c4f171eda429b3a63b9bd5d09340029324da1816855dcd57bb7"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile208.luau": {
+      "bytes": 22445,
+      "sha256": "f2476ac07ca2a3cb56ec4d4a5490b434d3a6b42010178907af4f21aa039e9f82"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile209.luau": {
+      "bytes": 25237,
+      "sha256": "6d41df8fa2b3fc63bcdca2ce03f5f4c987786235a8047993de6a8896d48ff45e"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile21.luau": {
+      "bytes": 25014,
+      "sha256": "b30021ffe53026ade2a6c0b72d7a3d1a004a7dac31b65918b101c168f4e5eb86"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile210.luau": {
+      "bytes": 12767,
+      "sha256": "23ca74dabf221131dc904399ac6ae3c45046b9e7207f16e687f6f85cf6513038"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile211.luau": {
+      "bytes": 446,
+      "sha256": "3c2f3ea1005c83a6021bb6b55544f4d9003cc7e20b2d4a601c428f4b70d1ec83"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile212.luau": {
+      "bytes": 15312,
+      "sha256": "1061c1b19c07da11be5a952fc78a6f84be1b9dcab20d09f15c39721dd8f18805"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile213.luau": {
+      "bytes": 26225,
+      "sha256": "ae80dfa846b9cabdeae1265fa35561ad4f0d0a07c6d6ddc47c00721fc045100c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile214.luau": {
+      "bytes": 9057,
+      "sha256": "01c2de6828f1b9c8784ef57ca7fad13d760fa84c35e4307267281e63a11dc49c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile215.luau": {
+      "bytes": 16591,
+      "sha256": "5efbe6eaafccb7df5bac629779d034bfe55902a8d447b8251d4eac1814b71e43"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile216.luau": {
+      "bytes": 25733,
+      "sha256": "d9a304fe9030fe8accdfa39e627b9c88694684d84525da538f52ee3a09f33d98"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile217.luau": {
+      "bytes": 9409,
+      "sha256": "74b07527ee00f6c5b9c76448567295c2052b20a2dbd7de7344e703dde0aa8258"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile218.luau": {
+      "bytes": 593,
+      "sha256": "f8daf588534b4057180c03a4e07711c9b18ab2f894250084bed95e576d3e86d0"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile219.luau": {
+      "bytes": 2247,
+      "sha256": "564c8c342e97963907b5cbeb391e3e3f5c0b727f751caf1f0de532302f8daa88"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile22.luau": {
+      "bytes": 14637,
+      "sha256": "836149f1668fbb1354fe3ba4507ff03f920303937d151a7f6b2a71659146af62"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile220.luau": {
+      "bytes": 31375,
+      "sha256": "a1c5a4b611536752c0ea8c57c77709b559fcbfdf02dbbbb9d87668e791bbd44b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile221.luau": {
+      "bytes": 9502,
+      "sha256": "bb22767f8a3d6a4a95d25b51f872d9e40175bf8f3b3230cecbc46e86e5d23d69"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile222.luau": {
+      "bytes": 20191,
+      "sha256": "96486fbb789ffff7ac7d6849cdc55318ae433766bad12f4613b95b70e6403616"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile223.luau": {
+      "bytes": 20158,
+      "sha256": "ae247e512e442fbb6a083444d30a7cc2ccf6fa0dd5d996093ef5284e79552c7a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile224.luau": {
+      "bytes": 4935,
+      "sha256": "be453ebdcdaa1a46a0836aebe15fe187b6e6b7dd841c746d4bbb4ae873088ee4"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile225.luau": {
+      "bytes": 16933,
+      "sha256": "f7205e0ce66c4f0c9d9117e69c80882f02f319c2cfffd7c1a9921b5bd53a4e7c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile226.luau": {
+      "bytes": 12693,
+      "sha256": "3faa8aaedfb6cff09ad3025020f602e78d6bcaf0f971e9ae3dc663ba29725a51"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile227.luau": {
+      "bytes": 4843,
+      "sha256": "0131ebccda5e9f9faec132f16bc74c7c55a02d71bbb529d3eab930e59cc39527"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile228.luau": {
+      "bytes": 796,
+      "sha256": "abf479243a40e6d2b7c36b9abf4af6d4456b003c4c16e11e727a173063d1f6b6"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile229.luau": {
+      "bytes": 2211,
+      "sha256": "6771044ee23887702654fc41b762e527ec6680ae3c75ed2eb472e334567a25a6"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile23.luau": {
+      "bytes": 25521,
+      "sha256": "be204e4109eb5accdb128bff75ac7e00c1b4e57473da568a015fb589dd4bfea2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile230.luau": {
+      "bytes": 20633,
+      "sha256": "7f7d480f57c690ff3e17b6786daf8b4b0858ce5914de824e5f01df3f6307f1db"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile231.luau": {
+      "bytes": 21573,
+      "sha256": "62d54aa0b4fd7fd99c5b7fb8c84e15f77021a5e646798b026dadeb553566ae31"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile232.luau": {
+      "bytes": 567,
+      "sha256": "294dbe8e5c9d68deab7e55ecfa55512c81a57f2a543a4a5bb9badb7058712323"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile233.luau": {
+      "bytes": 1727,
+      "sha256": "4848bac5b0c2c7463d7c0290abde2a0e917592e7a92b53a6b8c260aa93baefe9"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile234.luau": {
+      "bytes": 3033,
+      "sha256": "fb2a5af438a851d0b60ac458d27df7668b027a6acf9a7384317f3c70b73db005"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile235.luau": {
+      "bytes": 1537,
+      "sha256": "0d6cf8216b2e2615af4f22ef46046ad6690058af57b82eb58e9c38ed63ed52d0"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile236.luau": {
+      "bytes": 10963,
+      "sha256": "e95f82f99e773db5777224408e425a73bbf8dec237dc3b2f5f5cb119092bea42"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile237.luau": {
+      "bytes": 22523,
+      "sha256": "12374dc9f1530c4b6a6cf164ff760af9f85ff76180e22db421ee05f9f77801a9"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile238.luau": {
+      "bytes": 20594,
+      "sha256": "7622f152bdf9e4d4d554339b8a2d0a691a0ee84172d6fc458046711544c54775"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile239.luau": {
+      "bytes": 21750,
+      "sha256": "054e37cd56f60e0c717f4009fcae199f221c70e87e1acfa3ff9644c43bda1683"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile24.luau": {
+      "bytes": 34665,
+      "sha256": "f14fec3ec33d0cb6003808acb0a7871942bf065b6d6c5ac4c5a2552262a1dd7e"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile240.luau": {
+      "bytes": 18587,
+      "sha256": "6e42e556e8e60c1b62110fea617b9944dbcad4ca06c206a9e3179a6a7d3f99d4"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile241.luau": {
+      "bytes": 5431,
+      "sha256": "2a8c61373289386d347e2518e3e9f2a9ff21982162a48591f2476ddf61048c47"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile242.luau": {
+      "bytes": 406,
+      "sha256": "e97bfe86a7d7a5826f1bf0179d924ba16702b0329abc2783cdfc489d0687166c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile243.luau": {
+      "bytes": 3891,
+      "sha256": "2bbb07ed6d42c76dc966627172fa7ace953e2af43c6f642d31ecf072715cb001"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile244.luau": {
+      "bytes": 8126,
+      "sha256": "7258f88b473ce45e27591ea4d2d4e423c3e471d5997f470a1a1b5693b42e4591"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile245.luau": {
+      "bytes": 6820,
+      "sha256": "a047be34afb617267ee5d7025842cbf869f1db647ce716551eb77f880bd8d814"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile246.luau": {
+      "bytes": 3688,
+      "sha256": "c933eb64df90d6f7cd46ef9127bec04cbcd924f2d86848d1a21a6b9fc49e593a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile247.luau": {
+      "bytes": 3681,
+      "sha256": "d54eae7d6200dd262bbe802315295b3c4f02bbf569d228af8c911594e758de9b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile25.luau": {
+      "bytes": 37288,
+      "sha256": "0a8297fb9fe55bc3c6799af7241800c93922dc78cf30003b324dcf91a01c3c7b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile26.luau": {
+      "bytes": 19586,
+      "sha256": "d5a4339fe1fd773201ce5471c605c61fe1dd3fd0711e302eff6461357dec3e49"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile27.luau": {
+      "bytes": 23821,
+      "sha256": "6441cad4d184a0251d240b2ca7db6284d8c936919917118044eb61a965cc42b4"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile28.luau": {
+      "bytes": 16168,
+      "sha256": "f9c679777473ca76f1aecc48a3afa4d15435673c1b2ee5a381bd1dcfbc6c9a20"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile29.luau": {
+      "bytes": 3680,
+      "sha256": "4d8707e0d9dac27e7d76010c83b2a9029e9f71835c4742018ac98ed088d04314"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile3.luau": {
+      "bytes": 1076,
+      "sha256": "bdfb87fa36fc02b8e617e6347e0daa53a94fed7033a1e060807bfe047556da5a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile30.luau": {
+      "bytes": 10787,
+      "sha256": "8dc93e79362caa1260a2ae1be15480ea5402c29d3e1de18aea167f3d26203f4a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile31.luau": {
+      "bytes": 25593,
+      "sha256": "53fdd8dbb0aa44d749455211f19950d11564aa94ad414e1eb59ec743dd1fd2a2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile32.luau": {
+      "bytes": 24052,
+      "sha256": "2772e9cfcfa79dff494ed8a674e2d3718475ed9272efb7a10ec3ccdff3e8a3cd"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile33.luau": {
+      "bytes": 7926,
+      "sha256": "cfd2b64972555cb7ff6c6d532cdb6d35ede4e90276300f673e6d166b7070654c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile34.luau": {
+      "bytes": 13742,
+      "sha256": "577b6f68ea0734e7b9ff25e79bb1b66b42e07362a5042ee5d080481017c3c3fe"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile35.luau": {
+      "bytes": 26483,
+      "sha256": "1620e1439c607249a4eae97f22ee71212b09c3fac0e3122a8de5d4609c456807"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile36.luau": {
+      "bytes": 24141,
+      "sha256": "e69a77f163a805e708597a14332b8b160d4d5ba4a622df68d04247b97fb7b336"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile37.luau": {
+      "bytes": 9992,
+      "sha256": "7cbbca0c8dcf7ae9a7394342e215b5981cd44b190d870d207d976461b98d7c44"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile38.luau": {
+      "bytes": 20322,
+      "sha256": "15b26d7eccd505e0b6fff650d63586e936daa760a7e87941e356fff8ffc19e7f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile39.luau": {
+      "bytes": 20666,
+      "sha256": "b4fecbac51e26929e52225f1aecc6f8fea9c34689394cc087989e26b0ffc6ed9"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile4.luau": {
+      "bytes": 218,
+      "sha256": "770fd90414dc8d6c287fb7ffcdef3d2068761ec2fa0c81b36c38a3cb95928c6c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile40.luau": {
+      "bytes": 20480,
+      "sha256": "91a3651cdc697d0ba507c3421cc4fdc3ac4f551992d6bff0a09d9ff172fa51fb"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile41.luau": {
+      "bytes": 24320,
+      "sha256": "6ab3948c0dbfd727b10b9038471605644b6b808d319c7b7e5734b667dbbe01ef"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile42.luau": {
+      "bytes": 15090,
+      "sha256": "efd18f8a293fb00568546897c25a0a7b66b9b32011706ea98981c7c10bcd5cb3"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile43.luau": {
+      "bytes": 10256,
+      "sha256": "eaece48c5bbb5d6830995acfb58121edd1a6fc51f423ecf13b41c3d637d00e2c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile44.luau": {
+      "bytes": 21201,
+      "sha256": "f873a1953238e7000db7a7864439c1e5cab2ad7f75f754e69868ea8d4fae7f91"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile45.luau": {
+      "bytes": 6152,
+      "sha256": "da56e61efa0b3fefe79e7c1cff2c2cb4edc5091d8eccb2b019f672aae7dff927"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile46.luau": {
+      "bytes": 4815,
+      "sha256": "1a769cd31a97367d3cb1daf33221a91f97d0584762be8c51e7d4541ba9470303"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile47.luau": {
+      "bytes": 24376,
+      "sha256": "4c5ee60aa97d41fa84c0ed4a0d2a310141af284b83c35d838b0902683e8eff3b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile48.luau": {
+      "bytes": 29248,
+      "sha256": "95f6ba2979ab9c02f2bb233bdb31ad46543b1b794697e5fe17a7919a8c0b7be5"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile49.luau": {
+      "bytes": 18665,
+      "sha256": "776684cbd680b3519c80c61448e18e38f9c533d192d34c2bca2bef3e4310c594"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile5.luau": {
+      "bytes": 15502,
+      "sha256": "3ba4c843f4b412f6c058bd293294fe82c810d47b42dffaf6be9f1ca6fc03dbdd"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile50.luau": {
+      "bytes": 3669,
+      "sha256": "9543d4aa85dd85e75f56f14026708f30b218c5ddaa83b0aeeea53370f3fc98f1"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile51.luau": {
+      "bytes": 27782,
+      "sha256": "6b7d6811167fe0d3a8e7a98aebcb30add288dae19a319fb52aaae499cba3ed8f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile52.luau": {
+      "bytes": 23122,
+      "sha256": "fa8e27c20fb9454755fa71417e404171eb81d75741c5d4466ec9d2153571e962"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile53.luau": {
+      "bytes": 21999,
+      "sha256": "1eb8bffba07d4b5b6d1944a4a1146f3cc19aa01760042e91106ea95df61746e2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile54.luau": {
+      "bytes": 16719,
+      "sha256": "dcbee575b427cc12fd14e54bf1d1b18071313655aeca11b1af3f1f9af1871750"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile55.luau": {
+      "bytes": 27088,
+      "sha256": "01b4ddc586ba69fe6bcdebb4c5a03802843dea16da2fc666dc6dbca45d974a53"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile56.luau": {
+      "bytes": 15355,
+      "sha256": "4a35bb4d8ce75997fab2a8b0a944cdadde799c4eb42fd94353932bd65eb6fe38"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile57.luau": {
+      "bytes": 14577,
+      "sha256": "89502eaeac297c777e49c8f5075f3c646b99fc4139ac135da81366dbe959f199"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile58.luau": {
+      "bytes": 8999,
+      "sha256": "a53513452f94c242f88ede8eee9a4f0cca930a3391eb7ccb713831d59820b2eb"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile59.luau": {
+      "bytes": 371,
+      "sha256": "a91cf64dd26e1353d969c1c29da0499e4c24d0beed5789dada6a5474d5847a31"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile6.luau": {
+      "bytes": 34179,
+      "sha256": "c70b616ce6fc32f2b27a3528bb21bf30e5970bb485ca7e63d0aed3e2c2cd8811"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile60.luau": {
+      "bytes": 11719,
+      "sha256": "fcc75fdeb9edd33cf535fac5fc12996f53766129f87d83d1cd7f7c69364a3fbe"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile61.luau": {
+      "bytes": 16331,
+      "sha256": "d5309f2aa361f3b94100a6ebdeab9ea062b584ebf7cbc7c5ddd54a7ccf782a18"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile62.luau": {
+      "bytes": 26560,
+      "sha256": "45c7c655376c95c76f5eaa0bbabd414983ae21112315ddb60480a2a03fe700f2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile63.luau": {
+      "bytes": 4221,
+      "sha256": "f5c12508add31840bbe702f89ce756b9cb46a4f46b3d545dd4c7e4623798d2c0"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile64.luau": {
+      "bytes": 576,
+      "sha256": "f26805cad5362fd3e2c4dbf14ec9a3ab52af536bb491ac13a27616488fcd3ee0"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile65.luau": {
+      "bytes": 18406,
+      "sha256": "3549c8c47525e1a0b2d0b493e45b77aaf5b4e4c5ac9988b24a049c4624f8dafb"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile66.luau": {
+      "bytes": 24013,
+      "sha256": "fa699d0fdae24070c7083c3b178a0fb1f87109d22abd3069568a8b9d0f9b538b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile67.luau": {
+      "bytes": 32705,
+      "sha256": "c25be78a80a47375c79c3ce843b53be469d8d62324ee74ffce8c0160b009511d"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile68.luau": {
+      "bytes": 3107,
+      "sha256": "8722c3a3c65b9d70c3ca259fca5c7860f1dda5299b9c48ec1812ecaa1da19b14"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile69.luau": {
+      "bytes": 17069,
+      "sha256": "97f895ca5d4783b5558e2ca8d52f48685941b8a742b57e73b9d5031930028a0a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile7.luau": {
+      "bytes": 35112,
+      "sha256": "b3847d5aab56b0bfa54ecd20d73c0f0024243ed2a5a79b3c1eacc7b7eead6c82"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile70.luau": {
+      "bytes": 12988,
+      "sha256": "eff38190adc945eeba85e723c6714e34a8e3671c373a4de8e3ca7094537df2f5"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile71.luau": {
+      "bytes": 21125,
+      "sha256": "cda58a27fd915ad6307e736fa544ab14d30ef2d8d09f3abffe2c7adcc6653438"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile72.luau": {
+      "bytes": 29452,
+      "sha256": "6daa9a3d8da6c2affd31eade12431ae398ab04a81f973054fe63013b5dfbcb71"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile73.luau": {
+      "bytes": 28503,
+      "sha256": "ae9d620a8b8d703217bbe572a5d404cea3eea32a9bb9d3323825460e2f35ba81"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile74.luau": {
+      "bytes": 16071,
+      "sha256": "1b04ee0e1a9845d865dbdf8af3aa29a4f923fcdc89525d192c426207dcb37535"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile75.luau": {
+      "bytes": 4359,
+      "sha256": "5bf7df0415cac07f0a1492392d1bc611b35da50b4384ddae4a785394868ea93b"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile76.luau": {
+      "bytes": 2555,
+      "sha256": "c438a0e62f7d13d3a814740a67a723546a955964d4983e397adae6099a1c0044"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile77.luau": {
+      "bytes": 15952,
+      "sha256": "99de0649de79d49ca188ea6136675461e387ce2e120d96182dcfc826ea3ac482"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile78.luau": {
+      "bytes": 34539,
+      "sha256": "8ccec6af4aa816b31c03ef86e703e3f30dec63fe2f1bc741b41a3493603c3cab"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile79.luau": {
+      "bytes": 11043,
+      "sha256": "3281c0158c2e27dfc15d7478b0e69d4f0b3cf2c63774daf807c41680d2acb250"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile8.luau": {
+      "bytes": 10700,
+      "sha256": "afb6fdcc027342ca2f2f24ef79612edcea81680160bf79ed36fbcd630c236e0f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile80.luau": {
+      "bytes": 9035,
+      "sha256": "259b630b91c2b6dcce4af8952f4e35461d25ede8abe5029a386c16030e48edc6"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile81.luau": {
+      "bytes": 17433,
+      "sha256": "3fffc6218db534b4dba7b79a201d3ef7462bffe75c1a1c99596fa0f31ceedd6a"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile82.luau": {
+      "bytes": 11508,
+      "sha256": "5e873a837166411975f131927367d610782a747de301bb6e2be933aeaba7b75f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile83.luau": {
+      "bytes": 18130,
+      "sha256": "255097864612f4d1bf083e03574b5a984421cffff55d97e3aebaa7f32d3bb2f1"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile84.luau": {
+      "bytes": 4445,
+      "sha256": "c3112cc4b3a19d15459184320d8a0211ee04afd0ca7c7793f5f65a235daf000e"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile85.luau": {
+      "bytes": 24698,
+      "sha256": "6701a12c7b81ebe265173a9074a9e7a538bbe0754fbd499d842a3235f44f5b44"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile86.luau": {
+      "bytes": 23328,
+      "sha256": "b916c3f7be2fcefe821b6347995858383a33b40811c85f8458d81adc0890ac8f"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile87.luau": {
+      "bytes": 20866,
+      "sha256": "5780a2a6170536b2afbbdc64324beeba9af66f918115f7a8ea1e2990aee42162"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile88.luau": {
+      "bytes": 16656,
+      "sha256": "b553fa1213623e9459a7f1caf6466651b9aff05e235de217c8cff14d1c5f9523"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile89.luau": {
+      "bytes": 21101,
+      "sha256": "8176b327d5ace5d9a399e15c556354ee8b51a84b88a743090409f9eb3e48039c"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile9.luau": {
+      "bytes": 14387,
+      "sha256": "e39bb051367af844fc99f5d728d712f5177c35b5e052c873af09a92a3f0a9730"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile90.luau": {
+      "bytes": 28151,
+      "sha256": "f7bb45515e14a4a100f96f2aadaf8e76b8d57d6b80acc0bf8521b473d4c46d58"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile91.luau": {
+      "bytes": 38654,
+      "sha256": "fe39149e6c1324d3a75052ec99456592a3a2cbae209f442590c4adb034c8d199"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile92.luau": {
+      "bytes": 16222,
+      "sha256": "57dc2fbca861da1908dc39c6756675915a07b3ff0f7b1dad178be702b664a3a8"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile93.luau": {
+      "bytes": 209,
+      "sha256": "930b705c7cd5d29e2e030bea4ea419e4b962a2ef07119dce9edf3d3324a89c28"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile94.luau": {
+      "bytes": 19110,
+      "sha256": "c0c25eb319232154e0f68b2390247b2e11e4a217b0e847facd59db19a76827e1"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile95.luau": {
+      "bytes": 32674,
+      "sha256": "52abcdb9856d78c8ae6a64ec40f6bb068a3979c3feebfe666cb3de05a4bdd291"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile96.luau": {
+      "bytes": 14239,
+      "sha256": "0e64bea3386cad5e2c8f89db92dea739e6b4223b34216d11b0a9175a1ae1c3e2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile97.luau": {
+      "bytes": 4915,
+      "sha256": "9d2a2e787a2b567ffe3ab2fdd00e77107c509cddfd8e3072cd68bc4ab56ee2e2"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile98.luau": {
+      "bytes": 18154,
+      "sha256": "3bf6a5e34274ea740eb43a511d8627f1f70644a0a8aeb530dea3a50478e688cd"
+    },
+    "ReplicatedStorage/EarthShared/ForestRegionTile99.luau": {
+      "bytes": 19424,
+      "sha256": "68f6a946539b45700da450a2c1f181f47fdbdb3d446069d20754c5d1a9ab9fc6"
+    },
+    "ReplicatedStorage/EarthShared/Geo.luau": {
+      "bytes": 1381,
+      "sha256": "c6e0983a4eea205a3098f38f80d423f2c53d192fe04d9b57e8fddeebe574c4fa"
+    },
+    "ReplicatedStorage/EarthShared/GridMesher.luau": {
+      "bytes": 1618,
+      "sha256": "129cfcc17b5bfe3f3c66ba8cf3fb7d08e8d434b5855d003e0045fa438be90be0"
+    },
+    "ReplicatedStorage/EarthShared/HeightSampler.luau": {
+      "bytes": 1838,
+      "sha256": "a7585bff5849825db81bfc6516e714a5a199361870878c62c6e852de576298c2"
+    },
+    "ReplicatedStorage/EarthShared/IrregularMesher.luau": {
+      "bytes": 1159,
+      "sha256": "855db5ccf46e7dd0cb017e02cd66c242b29ac0e44f4a43d6acfd0613c184845c"
+    },
+    "ReplicatedStorage/EarthShared/MaterialGroups.luau": {
+      "bytes": 3612,
+      "sha256": "4bf22f7eb33f1c2e37354edfe57c80999830ecd2dac95a7ddd33b7228847b3d3"
+    },
+    "ReplicatedStorage/EarthShared/MaterialRules.luau": {
+      "bytes": 273,
+      "sha256": "0e7e938f78ab332103635c7d82c0659cc980351eeaccfc9cb2c6177ce353028c"
+    },
+    "ReplicatedStorage/EarthShared/MeshAssembly.luau": {
+      "bytes": 5275,
+      "sha256": "aa5158341b38147f9405a5d36bb28dd5de258dc2720f275dd5039d2c5ab8c0b4"
+    },
+    "ReplicatedStorage/EarthShared/PlanarGeometry.luau": {
+      "bytes": 962,
+      "sha256": "05ffc75c5ddc10eebb6f924a37a2abefb2e8f44ce796f90645caa4395d9bc5cf"
+    },
+    "ReplicatedStorage/EarthShared/PointSampler.luau": {
+      "bytes": 3186,
+      "sha256": "128a219876c6d11579714cceaad2662fefb661b6c11be631c9586ee738da3efa"
+    },
+    "ReplicatedStorage/EarthShared/Resolution.luau": {
+      "bytes": 394,
+      "sha256": "7e1a6ab4591faa98a1e34f62617e89f2b61788fa91296b6a19f2523e2a436823"
+    },
+    "ReplicatedStorage/EarthShared/ShorelineBlend.luau": {
+      "bytes": 1862,
+      "sha256": "e49c78bb60a0b5b283697481462bbf87b9d318829691fd41a3d68a58e77117bb"
+    },
+    "ReplicatedStorage/EarthShared/StreamData.luau": {
+      "bytes": 11044,
+      "sha256": "8c34ec41228b8416669e4591ef3fde0b4a821d638ecd396f22b12f04508a072d"
+    },
+    "ReplicatedStorage/EarthShared/StreamRibbons.luau": {
+      "bytes": 7848,
+      "sha256": "32d37b778e5a450bc9fa7f30af54a58e9280f5e201759a8e8f1838d86d4af5d0"
+    },
+    "ReplicatedStorage/EarthShared/SurfaceAppearance.luau": {
+      "bytes": 4220,
+      "sha256": "dee6bf5e2b62a44573a54b493a5487a7295756e53d7a925976b9debabe422511"
+    },
+    "ReplicatedStorage/EarthShared/SurfaceRules.luau": {
+      "bytes": 773,
+      "sha256": "fc8b8444b7247acac6ac8a8a4f766c74f1f2bda30b087fd35c4694ad859d6a7c"
+    },
+    "ReplicatedStorage/EarthShared/TerrainMesher.luau": {
+      "bytes": 496,
+      "sha256": "f57abee4bfa5c42ae469cc5a63fea76d466826db93e0d37dd3e21b896ec1b410"
+    },
+    "ReplicatedStorage/EarthShared/TestPresets.luau": {
+      "bytes": 6224,
+      "sha256": "c77c16811de3c68a4d5a249f53c4a809b0687ae7240fff23a81422889602d936"
+    },
+    "ReplicatedStorage/EarthShared/TileMath.luau": {
+      "bytes": 2334,
+      "sha256": "ad9516f1ec348f9973413ea347207fbc7a7323fcb9a8542353afe7c3abd6d3b8"
+    },
+    "ReplicatedStorage/EarthShared/TriangulationIndex.luau": {
+      "bytes": 3418,
+      "sha256": "0cf3f5179fe955c5beb57a59369d2193f6cff392960f9b1f153e635cfe69b505"
+    },
+    "ReplicatedStorage/EarthShared/Types.luau": {
+      "bytes": 2958,
+      "sha256": "129067eff30094a1056fe84e47aae91a49164cf0a5e5875b1fff27eb9cbf13c8"
+    },
+    "ReplicatedStorage/EarthShared/WaterColorLookup.luau": {
+      "bytes": 4997,
+      "sha256": "391a625d79f5e2bf31665c7c16867880ca42348f99caaa70f439768a3d50b29a"
+    },
+    "ReplicatedStorage/EarthShared/WaterData.luau": {
+      "bytes": 4216,
+      "sha256": "e6477afd5115d12d7793c67bf3210fc687f255473d4c9aa32abb038a59d805a0"
+    },
+    "ReplicatedStorage/EarthShared/WaterMesher.luau": {
+      "bytes": 9959,
+      "sha256": "fc70b1e2cea085bd90cf1ccbb0dbe3cc5353ef958bdee2f0b0361fbe304f7bdf"
+    },
+    "ReplicatedStorage/EarthShared/WaterNetworkColors.luau": {
+      "bytes": 10245,
+      "sha256": "f9bcde9966749d0e9b82a1eb62155625619f9f5341e012858cf73ea6a75e2317"
+    },
+    "ReplicatedStorage/EarthShared/WaterTopology.luau": {
+      "bytes": 4828,
+      "sha256": "044144bb86b1fb0021ffcef04b97376bac690ce6e32ea27f7f7e4798ad472c6a"
+    },
+    "ReplicatedStorage/Foliage/CanopyGeometry.luau": {
+      "bytes": 122774,
+      "sha256": "f837213956510818190c7ab3e2cb01d2443081e57eb47316bea6258b55d42567"
+    },
+    "ReplicatedStorage/Foliage/Catalog.luau": {
+      "bytes": 698,
+      "sha256": "8e2d157e5280222e7dbb0526dfb5edf06f9b1de7ff871277ea0c57ce7094a560"
+    },
+    "ServerScriptService/EarthServer/Budget.luau": {
+      "bytes": 919,
+      "sha256": "506bf46a7c1ace694f0ca3a5b5245ef623b7f10d75ee7b807d35b062ca5a4196"
+    },
+    "ServerScriptService/EarthServer/BuildProfiler.luau": {
+      "bytes": 4434,
+      "sha256": "53145000b986859291cb9bb351dc6dc0a8becf18ce054bc953b6c13e896af773"
+    },
+    "ServerScriptService/EarthServer/ChunkBuilder.luau": {
+      "bytes": 4386,
+      "sha256": "8f537ff4762f516c9cea1116c57d2a87a3c1c7e3173992fdb50d36997f3abd1e"
+    },
+    "ServerScriptService/EarthServer/ChunkScheduler.luau": {
+      "bytes": 3014,
+      "sha256": "0d170e5fbd9c6884698b64aed5b9245c57a13d2f155e9c85aae75a6859939889"
+    },
+    "ServerScriptService/EarthServer/ClientSetup.luau": {
+      "bytes": 1898,
+      "sha256": "24c120e7d1eaa9b32b43925fa6b445f637859663c85d64d0d06eaea6c7022df1"
+    },
+    "ServerScriptService/EarthServer/ComputeProfiler.luau": {
+      "bytes": 6261,
+      "sha256": "774ca9f196717325d700d150b35138bb1724b5a762ab2486e4031f5d2f8ed2c8"
+    },
+    "ServerScriptService/EarthServer/Executor.luau": {
+      "bytes": 5272,
+      "sha256": "40e62fb01f5003deab3c057fad1710e2d6c2f931d92420e058d289d50ace1ba0"
+    },
+    "ServerScriptService/EarthServer/FoliageBenchmark.server.luau": {
+      "bytes": 1368,
+      "sha256": "a085877043b5df9a002db9ad1c918fb3db602a0a162e995570c9e1a8d3aaa3ad"
+    },
+    "ServerScriptService/EarthServer/FoliageTask.luau": {
+      "bytes": 1957,
+      "sha256": "f18cadf68832eb937a1124f734e248ca16888c9a1550144e12a6b2eafeb47269"
+    },
+    "ServerScriptService/EarthServer/HttpJson.luau": {
+      "bytes": 3800,
+      "sha256": "edf91c7be9c35abcb8283c0ba3b79c47f8ac3a34eccd2534b2c6c039357b782a"
+    },
+    "ServerScriptService/EarthServer/HttpPackPrefetch.luau": {
+      "bytes": 2200,
+      "sha256": "3f8224fe549b68b5e5d93c749ea7057ed2775218d1acab56528b86e6aef63886"
+    },
+    "ServerScriptService/EarthServer/HttpRegionJob.luau": {
+      "bytes": 5694,
+      "sha256": "cc3cdb1cd56ef90fc535a39d78ead12a66271dbcf9a2840655ca189dbc52e0ba"
+    },
+    "ServerScriptService/EarthServer/HttpTileBatch.luau": {
+      "bytes": 4045,
+      "sha256": "27271f7791572fe4d1e7cd2c646e6f147214ac522776d91c985e6c3fd7bafdab"
+    },
+    "ServerScriptService/EarthServer/HttpTileProvider.luau": {
+      "bytes": 13035,
+      "sha256": "8070eed7d00b4086f8ba6613553f60add991ac4c7edeeb41780e60702e8dc220"
+    },
+    "ServerScriptService/EarthServer/MeshBuilder.luau": {
+      "bytes": 7411,
+      "sha256": "a12e6ef3c1b0b5b2e5f613f5f43a318c323ec5aa0d424d0c9f7ba4ceb3902e00"
+    },
+    "ServerScriptService/EarthServer/MeshCache.luau": {
+      "bytes": 1029,
+      "sha256": "dc1a3e75509b4d74b048b4d0c034b1f836c654a4794597dfbcda6947f5084a56"
+    },
+    "ServerScriptService/EarthServer/RenderMetrics.luau": {
+      "bytes": 1788,
+      "sha256": "a8c3287c95ca52cf1dec464de7e67c39ce033186bdd5ad397dfed5fba939e15b"
+    },
+    "ServerScriptService/EarthServer/SpawnService.luau": {
+      "bytes": 4418,
+      "sha256": "2af991c5a22db661afc99f34a257bc9c78d08fbc7ac8f1ef9e542f0019fc0bc4"
+    },
+    "ServerScriptService/EarthServer/TileProvider.luau": {
+      "bytes": 1787,
+      "sha256": "8eee38bddbfe560d6b6547443b9ab15b8d2f1c29b0053da470fb46eca886b976"
+    },
+    "ServerScriptService/EarthServer/Worker.luau": {
+      "bytes": 1648,
+      "sha256": "7a68bd99003013656b98dd2df7cb74ce70f198a2b945785f7b43697f562bbeec"
+    },
+    "ServerScriptService/EarthServer/WorldService.luau": {
+      "bytes": 24725,
+      "sha256": "cd606a9772071b5570eca0bfefc4ded912e52a098f99684becfc5814d2ba2617"
+    },
+    "ServerScriptService/EarthServer/WorldSummary.luau": {
+      "bytes": 5165,
+      "sha256": "728eae99a19a72ec6bb1dc85eab3026ededd2201d1144206d16a69cbdee1bb88"
+    },
+    "ServerScriptService/ServerMain.server.luau": {
+      "bytes": 1094,
+      "sha256": "7fbd098813d424e0bc4723735973096e9d0a2df6a95c90f1b93ca61ceaf40f71"
+    },
+    "ServerStorage/EarthData/AlpsStreams.luau": {
+      "bytes": 51166,
+      "sha256": "82a80ceef4ac7fb1c8162a7d3c8f79f585c31d9fb3a0d22a6ac491ef068665a3"
+    },
+    "ServerStorage/EarthData/AlpsStreams10km.luau": {
+      "bytes": 6592,
+      "sha256": "2c318d130af9b78cdbb42bb2b321b6a4a51016e1feddf70dff0380a1e0e12880"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges1.luau": {
+      "bytes": 32558,
+      "sha256": "43981dcf000dd577e63432df2f4f11352fcf9555393ae99510544eebe83e0a49"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges10.luau": {
+      "bytes": 1544,
+      "sha256": "fbb3ffbed50f758e6c242d03c5340f0c9a1f15bd957ced965efe65c3f3db3ad6"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges2.luau": {
+      "bytes": 35101,
+      "sha256": "e06d635962257931184b5a535b26ef1266252b274c1f2c3d53b7e0f65668dee4"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges3.luau": {
+      "bytes": 35101,
+      "sha256": "9939fd5d0595807f7d52ea4336cfb51063ad76ee5362212c6789abf99687e343"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges4.luau": {
+      "bytes": 35100,
+      "sha256": "b1d14c38bf1896bd7fa938f76cbc925054ffca460ab72ceab7b9a1f59e836e79"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges5.luau": {
+      "bytes": 35100,
+      "sha256": "b278d704391b213f7343d217de44fd4e2df6ec5b42810b4c139fb9c6ab2247b4"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges6.luau": {
+      "bytes": 35090,
+      "sha256": "831adc5545b9d2d56aa6502fdf774a38d7c8aea4ad2b703339ec5193b90d8977"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges7.luau": {
+      "bytes": 35240,
+      "sha256": "452d6df88ab74b244358b60840f17d8b89ce32fb261102731743a8411c870ada"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges8.luau": {
+      "bytes": 35503,
+      "sha256": "d38f9e7478d8000ba43bc3622dc08f48e399c95b006fb1d882cc350d7db85750"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmEdges9.luau": {
+      "bytes": 36097,
+      "sha256": "9661edb67e31ebacac11b2e9c28e2aa38f0bcaf1a3c0d2fcc8f69ec4a08d3d07"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes1.luau": {
+      "bytes": 41256,
+      "sha256": "6d83fbab1ee21a90dc28363fcbb7634168ed19da0cd5382c189a9941457e4985"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes10.luau": {
+      "bytes": 7576,
+      "sha256": "3698736a03b52d0806e44c5972561ec2058da5113801215c3105dbf5a96425ac"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes2.luau": {
+      "bytes": 40576,
+      "sha256": "a057381f4256765519a0268aead4be987718cf7ead97a1a3708e6aee98900125"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes3.luau": {
+      "bytes": 40423,
+      "sha256": "5ae50dbd23c93fdd3aa998896ad61be34e4d83f84d7b94f70c6f72c2f76eb488"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes4.luau": {
+      "bytes": 40298,
+      "sha256": "9856d0c65f358d55791cbbb1a2c52fee4a3c7ebb77bcca468427dc92c60e6025"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes5.luau": {
+      "bytes": 40760,
+      "sha256": "c80fa2abbc4013daa243183c2f41ac7f86d5870dc72ba55e5841aa1a6d6c6b88"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes6.luau": {
+      "bytes": 40890,
+      "sha256": "43d52ef245e41f52ea7405ac5d750bdc1c6b7b5df851c2785e048a11b279b5b2"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes7.luau": {
+      "bytes": 41083,
+      "sha256": "65e3a7433178ac4b4c18bc3003d86f591622897e87fd1f8d4a4d2c9206279d5f"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes8.luau": {
+      "bytes": 41140,
+      "sha256": "5821d074f308242c202d7ae81e3895dd12e9b47d85d66a8b1dad6baddcf6a5e9"
+    },
+    "ServerStorage/EarthData/AlpsStreams10kmNodes9.luau": {
+      "bytes": 41660,
+      "sha256": "fe9e27f1165d61bdef66c7babb7332ed2d87481e9ccea21145dd80447f0ab3a0"
+    },
+    "ServerStorage/EarthData/AlpsStreams20km.luau": {
+      "bytes": 35160,
+      "sha256": "7b6f7efc614acc9e9ed89116c507e295fd0b51579d8c618b6522122724dbb0cf"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges1.luau": {
+      "bytes": 31608,
+      "sha256": "d47ad762ea5ae6c57faffaf94bdba0df199e47ab22d9be5bd0cdf776966525e3"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges10.luau": {
+      "bytes": 35266,
+      "sha256": "1771fd15fe62fc2621548137b10f694f1aba68c3e0f24ea272b3f91ba792ac5e"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges11.luau": {
+      "bytes": 37104,
+      "sha256": "fbe0869455f0e6a463cbcaa0265937b8f74e11bc1cecb4a90236c35020bb1514"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges12.luau": {
+      "bytes": 37093,
+      "sha256": "2e9347d3d437f127a10e58fbef05f5fc8b4822746e998317d15f7034b06c0180"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges13.luau": {
+      "bytes": 37100,
+      "sha256": "cc261af491ed0711d170077365f7e2f90a7621affe4de6895346d35fc5fa7dc9"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges14.luau": {
+      "bytes": 37101,
+      "sha256": "45387f27166e7c79db33163395043039925fd3dc2772c80eeab9fef3c57e67bf"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges15.luau": {
+      "bytes": 37088,
+      "sha256": "006123ba4e19b37f2a500f7ebc2a439af0686f2c717f5d33eaccf80fb5236119"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges16.luau": {
+      "bytes": 37074,
+      "sha256": "c6932efbf86da6cef52c4740e2316133e318a3a137684074bdd77d36a90275ed"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges17.luau": {
+      "bytes": 37089,
+      "sha256": "f292f790a356484b397e33a9e967c5b5838e91c570a27d054bde93913d61580d"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges18.luau": {
+      "bytes": 37100,
+      "sha256": "960257f7050dc86d857ea19da0971a30e57d445b2fc78befec709328e26783f5"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges19.luau": {
+      "bytes": 37095,
+      "sha256": "24787a534b01e5c39ba7a2566b5663bc194c55de4cd5d0863da09e1f955cb759"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges2.luau": {
+      "bytes": 34102,
+      "sha256": "158a6ccdf3c6b815a32db88fb386b1db7e689f24130ec7d887c7656bf6dc5f94"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges20.luau": {
+      "bytes": 37103,
+      "sha256": "4ed85410fabaffbcc46ce31f65dc8c1e68e29b9ad3816ad5ecc5ce6384bb6385"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges21.luau": {
+      "bytes": 37095,
+      "sha256": "8bd765947d61e67c0efd43b862e167800f8d0fc088b06324fdc85379771fa6d0"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges22.luau": {
+      "bytes": 37090,
+      "sha256": "740b72f7df68735ce59164891acc2c648a6f8b6278407fb0400afec512c6f8bf"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges23.luau": {
+      "bytes": 37091,
+      "sha256": "82f488caece0abe5d1a06e2346a2cd86e1793106179217da3683d9b483966600"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges24.luau": {
+      "bytes": 37140,
+      "sha256": "fa463069fed1a05b8fa65ac8474ca1a6b309b034a058ff311a597cb4a4b2941a"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges25.luau": {
+      "bytes": 37075,
+      "sha256": "ccdb164ff1f9412ad798f06de2f07d0353077c9da96e7f269dd4656dc023b695"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges26.luau": {
+      "bytes": 37078,
+      "sha256": "d842f9a2398de4b330c064a2290bf931efaa5f81f881de9a97d2637dae31a72a"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges27.luau": {
+      "bytes": 37098,
+      "sha256": "b5721c61df4a0cb344a85c532aa14e417fb669211329bbfd063b07a6b51f6c99"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges28.luau": {
+      "bytes": 37089,
+      "sha256": "a1066bdc69a44905364bcb5406b4a1285edd17665399ba090681840069c1ba1f"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges29.luau": {
+      "bytes": 37111,
+      "sha256": "1975fbe406e60e76d1ee4c5c2a1e5ff5f3d07ad6fd3450d0e3a1ac9bf50dce11"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges3.luau": {
+      "bytes": 34102,
+      "sha256": "9a37241a46045fb19c7cca14e3821b328dcae5f5d66f5b73ec258bed52390975"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges30.luau": {
+      "bytes": 37117,
+      "sha256": "316a5e337ab14609ad5b18057f8513a36982666d7e8c94236fbde7bb92aacc9a"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges31.luau": {
+      "bytes": 37226,
+      "sha256": "a3ea044ab9bfed9c87254454a2176db2c75e1a0d8fd53693865b28b68fdddf05"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges32.luau": {
+      "bytes": 37098,
+      "sha256": "a925d7cb280d637f2c5a2b6d0e7ca41cf523ebb97b952124665f099901047d61"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges33.luau": {
+      "bytes": 37099,
+      "sha256": "46d375cb92f72dcddc85ecb1ce969087172dd65e045dfb99480d7ce983cde492"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges34.luau": {
+      "bytes": 37092,
+      "sha256": "1c4400253e546fd40c6e49ec874bb01fb8ba65cf8be84a62410fd1d32506f4bb"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges35.luau": {
+      "bytes": 37083,
+      "sha256": "84d994873cf474ed8ca9e8bcc8a56f214054e3c14d19f501900fcef39971ccb7"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges36.luau": {
+      "bytes": 37096,
+      "sha256": "ee55cb94a8d4f28a33be0962c494815dea7f40c5cf62c8e76c633360c63086fb"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges37.luau": {
+      "bytes": 37097,
+      "sha256": "97e0b55713243bfa386a29698a85e16089f22f8896791efb60f20a6a088f1e2b"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges38.luau": {
+      "bytes": 37584,
+      "sha256": "20d879819bcb97c501d6574205e0b2c5ebd785bcee3aab13761888365fd87ea9"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges39.luau": {
+      "bytes": 38099,
+      "sha256": "f0965d751e00c5afb02ad3f0af2f7c619fcc31ba5bcd5a9615a3564a7778e6aa"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges4.luau": {
+      "bytes": 34242,
+      "sha256": "0a1cf8024ee603cdccc9ecb64103b86b42d0b4985c6ba4b979a95159db1b891f"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges40.luau": {
+      "bytes": 38104,
+      "sha256": "60fb63a3dfce79c75c44ea7617c9fe2484642ed703ce38e3612f85ca27e025d3"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges41.luau": {
+      "bytes": 38104,
+      "sha256": "0b85a2d790d93b697068c54341a6d69ee6b3e62ee7a327a2e97b73a12c3821e5"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges42.luau": {
+      "bytes": 38092,
+      "sha256": "269152faee138a60dcba5d802251fb068dc4555c37538066fb4fde378b2d4639"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges43.luau": {
+      "bytes": 38087,
+      "sha256": "443a31dde012fe1603891557cc55010e47d1e748141b91478a20398d516ceb83"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges44.luau": {
+      "bytes": 38077,
+      "sha256": "90ef4ed11642731519278b9060e7de0754733876d05d2f15ae3b245e0f35bdb5"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges45.luau": {
+      "bytes": 18377,
+      "sha256": "6a353d9ea010ee69b4282d8994dd17fad0bcde25e38ddcc270d7ed05b27849ac"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges5.luau": {
+      "bytes": 35915,
+      "sha256": "6181cd910e3f1a0d2be49f85f1b963cf102d72c361371915759c24daca6dee86"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges6.luau": {
+      "bytes": 35104,
+      "sha256": "e366b6bab75d14bf9be21d977dc89adda72661992ffa1dfaead5a7b42a61060b"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges7.luau": {
+      "bytes": 35104,
+      "sha256": "aa44ed31d4aa3fa54d665ecb005ffdbcd82d14eda35d1f185cdd1da22d5cc92f"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges8.luau": {
+      "bytes": 35102,
+      "sha256": "3a33c4c9f05bf57a95a26907176fbc5754abefd2f4d7f5bd1249214b582177d2"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmEdges9.luau": {
+      "bytes": 35103,
+      "sha256": "e598eb6ea681a8cf97fe1216184ccca91273019ac5ed6f5019ad9804be35205a"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes1.luau": {
+      "bytes": 41361,
+      "sha256": "ef6de27e36949257818993efeb015e457d24742324a415d16b3259513431c997"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes10.luau": {
+      "bytes": 41336,
+      "sha256": "d731c59eaccd5c96c7ee27536547274e1d64d4f9615ee42f27567d03f7571027"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes11.luau": {
+      "bytes": 41965,
+      "sha256": "183cedada82d8d1e3dc41c995f219340d5dba623c8a3949e04552a5b47f24d15"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes12.luau": {
+      "bytes": 41833,
+      "sha256": "05dabfed71eb46d8ce6d667d813d452b49917133e4bb73f77bc171b68b5f4b63"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes13.luau": {
+      "bytes": 41146,
+      "sha256": "9a29c8daa4295e38f8c68e71b5ef645b6d6781647897249beb5e58e9009529ab"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes14.luau": {
+      "bytes": 40837,
+      "sha256": "f35045c5a914d6e63579b42dd285dd0617b23b2868f468d6b1b1c90373a751ed"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes15.luau": {
+      "bytes": 41792,
+      "sha256": "2bba9fd752e6abe856fa1e06d736ae22c2c764a168d7c64ad00f99a345131418"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes16.luau": {
+      "bytes": 41891,
+      "sha256": "51ac578df63c8d44663148e48cb57855a95588a147f48d174bf97c6a120b09fa"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes17.luau": {
+      "bytes": 40790,
+      "sha256": "b1daa5ed2ad15cc62b42e7f18675737f0e896211bc569a3a9f41f3e23946eba9"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes18.luau": {
+      "bytes": 42303,
+      "sha256": "d58ae76b16792351f86cceb45e4070aec26c72ad9de9c35f6e5593477cf2558c"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes19.luau": {
+      "bytes": 42120,
+      "sha256": "f09ddddbf5beaab757641c2a53d53485bce6b91fff0b3d77bca12974119e1383"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes2.luau": {
+      "bytes": 41769,
+      "sha256": "35d3b1e4e8ac526c2daed13b2bc4008274fd9f79f738b855ca42031a39f9b4c6"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes20.luau": {
+      "bytes": 40890,
+      "sha256": "38faedc1571545fb551061b8d19d368b05ac0d898275233fe4563f6e162de8d1"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes21.luau": {
+      "bytes": 41336,
+      "sha256": "a2e6ee4a2120ec746f769c4b06b7cc37e5a7060b449f3e01ab3b5f0587c6fadd"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes22.luau": {
+      "bytes": 41518,
+      "sha256": "c9fdff3d56c643c4cf097072643dc997552411fd2d8b0e508544404cd79a57d2"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes23.luau": {
+      "bytes": 41939,
+      "sha256": "43fc8641d7d91229772b81fe3f2f2f04e883fe69fbe7051d999f9ab36a7735a2"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes24.luau": {
+      "bytes": 41850,
+      "sha256": "8f3e9f03dd4a33da1f05def13ecd6e1c4f67c243fff13d8e56d25a5ab84d9ec8"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes25.luau": {
+      "bytes": 41444,
+      "sha256": "ddab1c7abdbd9ecc5bc872537fc6b7d4e0649f637e3f8afdb64c3bff42e1b2cd"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes26.luau": {
+      "bytes": 41198,
+      "sha256": "f867b4ba1188a5ccd190655eabacf5c8f85d4037ccb169472e98a9f306684efe"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes27.luau": {
+      "bytes": 41849,
+      "sha256": "b9f602a32d51e52b0c4837a8eb2942eb85b3aa28d696a4006c8d6efb1da1a30e"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes28.luau": {
+      "bytes": 41546,
+      "sha256": "9fbc10ebc735dbed1c56e4081bb5c8a0e0e531e8aa9105c34cf607bbf91204f5"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes29.luau": {
+      "bytes": 42341,
+      "sha256": "d00372a810d60c84077487acfac7f3e198db6cdc35b7d7481974dc842af956dc"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes3.luau": {
+      "bytes": 42062,
+      "sha256": "6dbd8e5e806a13cfbb3a53b4f28364a0cf60a25e4d7488b4c93ffebc17f38c8c"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes30.luau": {
+      "bytes": 41544,
+      "sha256": "c38604358535db507f00ba72c634cb28df10adbeb8b66fcac84ddb7bc3c3928a"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes31.luau": {
+      "bytes": 41989,
+      "sha256": "3a409a100b9525e9919eba186aca70823c1138bb263c6be0a91e4576bdaf9369"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes32.luau": {
+      "bytes": 41669,
+      "sha256": "6cb1619567588b42093171ad99de38d0bcb0ce1168fb4a6f89666b4d9b4fe30c"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes33.luau": {
+      "bytes": 42684,
+      "sha256": "d62473d03263540282062276b0221b4604e7742e2d7022df91a541e555b9d962"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes34.luau": {
+      "bytes": 41624,
+      "sha256": "6c6fec84596a451e3c4f109ed5075ce017738607b15881aaefc955573754308f"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes35.luau": {
+      "bytes": 41415,
+      "sha256": "f86e1bb49e1e5c9a48d9220e86570bb56f90dbc2ad104cd84574d3c13ad47b15"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes36.luau": {
+      "bytes": 42159,
+      "sha256": "2c2fcc8e48f3d8a6ca1f4285ca44065595389e9c67d2ecd3913866403226bc38"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes37.luau": {
+      "bytes": 42105,
+      "sha256": "42b120d92ea2b8f65a4ca277b9e49cb03e622a4b250aa185a1b11c37213a6180"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes38.luau": {
+      "bytes": 41677,
+      "sha256": "64f055d3d5d783d923e399a21f8edbff90a3b72501fe057a31d1b3a3978bc95f"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes39.luau": {
+      "bytes": 42084,
+      "sha256": "7059a82ef773d5a3ad99c1d474ad06e6001098456345ac5c2387e5c198d4cbc4"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes4.luau": {
+      "bytes": 42605,
+      "sha256": "f945c2ffe2080b200a826de8bac23459a9e0c72e20b510c79ab1878a64645d3a"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes40.luau": {
+      "bytes": 40958,
+      "sha256": "d312c740de8070f8846f0d38c47d5f523268774755a04e62cd988eb76695b9a5"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes41.luau": {
+      "bytes": 42650,
+      "sha256": "c630b218d699b2fe738bb0f49a6cd3c1a688f24d3fa3f6752fa465cb326672b9"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes42.luau": {
+      "bytes": 42879,
+      "sha256": "0df9dd68b528e0d65f7aed1b18fabe9d899dacb480075774937bd88a1063abf8"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes43.luau": {
+      "bytes": 42103,
+      "sha256": "79603328a324b1d1e8e56b4e2da628c04688c269dadbcc8bff8cb4ae2b964240"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes44.luau": {
+      "bytes": 42137,
+      "sha256": "b8bc9c5426bb9a2683e36c749fee05cb350d7fac1faa8de2abf025253201de42"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes45.luau": {
+      "bytes": 42053,
+      "sha256": "bbb97227ea73a1182c1d6618c2be74585633a6ad12a1f34e64e64831435e3863"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes46.luau": {
+      "bytes": 6374,
+      "sha256": "362b8792aa8a4a00af7bde8cdec0b4203fb96cba5e809a4dcd6feae39f69295a"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes5.luau": {
+      "bytes": 42074,
+      "sha256": "bc12645f911e1d03cdfbda988025b3f83151c1fcb19eac01c0044596564f880d"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes6.luau": {
+      "bytes": 41882,
+      "sha256": "bd87035fdd93e70231e07c25a106a8a74871a727a9dc3c3a3ce6c837e2eef4e2"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes7.luau": {
+      "bytes": 42377,
+      "sha256": "6d105ec92f71b65ef6d155c8da1cc03351dec4fcd6c1fcb6d865fb7ccefccfc4"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes8.luau": {
+      "bytes": 41579,
+      "sha256": "eaaed69ba59a82005550f5d57f5f71d8da0cae31eeb8bf01f34e57c6d42dce2f"
+    },
+    "ServerStorage/EarthData/AlpsStreams20kmNodes9.luau": {
+      "bytes": 40617,
+      "sha256": "6796f4e7c392a23e2bf9f2c28e9ade933c058ca4e8576c5759612d19f699dc8c"
+    },
+    "ServerStorage/EarthData/AlpsStreams5km.luau": {
+      "bytes": 184816,
+      "sha256": "2ab157390bca6d066c0e9183ce8d9376d67119e457322646b60c5e2f7e8b7d24"
+    },
+    "ServerStorage/EarthData/Rainier.luau": {
+      "bytes": 38625,
+      "sha256": "1cbebc8763d21a10ded7c5893723fd70e629ac1a7b5dc7e632471fbe95e85878"
+    },
+    "StarterPlayer/StarterPlayerScripts/ClientMain.client.luau": {
+      "bytes": 1345,
+      "sha256": "a85dfa56bda8d576e5de7e38c6c26db7d61d71d401d8738e230ad1d7c57de93a"
+    },
+    "StarterPlayer/StarterPlayerScripts/ClientMain.meta.json": {
+      "bytes": 48,
+      "sha256": "9d9eb0eef15790421c51393d51a092537bc1b472cd5ee4976a88c52396fd72da"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/CanopyBatch.luau": {
+      "bytes": 3326,
+      "sha256": "d9b125e0d2cbe0d92c5874eb6ddb817b43fb96d367c62121405e32d0c49c7866"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/CanopyMeshBuilder.luau": {
+      "bytes": 5414,
+      "sha256": "708159e7b3c872e6478f81320a82f818466091dde11b2bce2e0905ae26e3290c"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/CanopyStream.luau": {
+      "bytes": 14359,
+      "sha256": "13ffa9b57550a485a6565e3048afdc5fdf1cef3b8aa0d5eef2906941880ac189"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/CanopyTrial.luau": {
+      "bytes": 20124,
+      "sha256": "4304f6aad5791fd8ca582dab79eff7682b2b5fe420edce4f8d43142cd2da5e47"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/DebugController.luau": {
+      "bytes": 12057,
+      "sha256": "b96319aa7525a0edb41cc9b878e0243dad36bcfb6bf99ac1a6f0869418bca2a2"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliageBenchmark.luau": {
+      "bytes": 12491,
+      "sha256": "ec41cf37299808f6bd3e4c69a663eedd5a16dae0eb64fd63fdaa7b42f9dcd64c"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliageController.luau": {
+      "bytes": 29042,
+      "sha256": "ade581311dab2a2d280d0d0ff84b24dc8737dc9d20c171112f0dfb9c2faabd78"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliagePool.luau": {
+      "bytes": 1783,
+      "sha256": "53c269f664dda011610260beb8b42bf0e70915d131496446ee51d4054967a103"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliageSelection.luau": {
+      "bytes": 2629,
+      "sha256": "d1ae0998172d83d579874490d332917bf782ec5582daf1a22fa0b7d02ce07c04"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliageSettings.luau": {
+      "bytes": 6796,
+      "sha256": "a04ab33a76f6a8fabfd4a92157c5d6e407617b14c2be5167befe705b2a166d95"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliageStress.luau": {
+      "bytes": 12324,
+      "sha256": "9ff49c858f5d2ed5e30688fb132f1dd8de7f7be258bc33465bf534ef88325cc7"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliageVariation.luau": {
+      "bytes": 5825,
+      "sha256": "5d8a055c6533c34918de61aaf95f0c9ed26e46e1743bbff38cf2096bfd2cb5dd"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/FoliageVisibility.luau": {
+      "bytes": 5118,
+      "sha256": "fbf2a1424bd5f0031120ac0572b9f0658f1a1a8a7eea3a158ecd97a0b3e720dd"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/ForestStreamer.luau": {
+      "bytes": 5438,
+      "sha256": "f99c1d82808a4bed602803edf317890e4021a3d25d4fa3adc0c66f16616efde3"
+    },
+    "StarterPlayer/StarterPlayerScripts/EarthClient/WorldController.luau": {
+      "bytes": 1230,
+      "sha256": "3497125d8a5057968aa1a2f1c73a887f8e7bed703d84efd01c5fcca183efa1a6"
+    },
+    "StarterPlayerScripts/ClientMain.local.luau": {
+      "bytes": 1345,
+      "sha256": "a85dfa56bda8d576e5de7e38c6c26db7d61d71d401d8738e230ad1d7c57de93a"
+    },
+    "StarterPlayerScripts/EarthClient/CanopyBatch.luau": {
+      "bytes": 3326,
+      "sha256": "d9b125e0d2cbe0d92c5874eb6ddb817b43fb96d367c62121405e32d0c49c7866"
+    },
+    "StarterPlayerScripts/EarthClient/CanopyMeshBuilder.luau": {
+      "bytes": 5414,
+      "sha256": "708159e7b3c872e6478f81320a82f818466091dde11b2bce2e0905ae26e3290c"
+    },
+    "StarterPlayerScripts/EarthClient/CanopyStream.luau": {
+      "bytes": 14032,
+      "sha256": "ab802b4c2d148cdd9e6a6f280155fc6a3745bb98e692d344dd3c0e2bc8d46b50"
+    },
+    "StarterPlayerScripts/EarthClient/CanopyTrial.luau": {
+      "bytes": 19702,
+      "sha256": "f94d1051f71b5d79c41c75a6d38db3b9b37c687bc6b6adc9cdfe9008b2e5fcda"
+    },
+    "StarterPlayerScripts/EarthClient/DebugController.luau": {
+      "bytes": 11828,
+      "sha256": "f3c44f94685283c18af7ba3c1db1727e3628ab7161abe9e6e16ab3093f146d69"
+    },
+    "StarterPlayerScripts/EarthClient/FoliageBenchmark.luau": {
+      "bytes": 12254,
+      "sha256": "a2c31e0f9cc87fe98220b3d7a0341622daefca5e41a1afd97c64003cc3746780"
+    },
+    "StarterPlayerScripts/EarthClient/FoliageController.luau": {
+      "bytes": 28485,
+      "sha256": "c394a7d2922ebd5d2480f8cb1b96e4032dc30cd34b2b3d3f58743e525eff343e"
+    },
+    "StarterPlayerScripts/EarthClient/FoliagePool.luau": {
+      "bytes": 1783,
+      "sha256": "53c269f664dda011610260beb8b42bf0e70915d131496446ee51d4054967a103"
+    },
+    "StarterPlayerScripts/EarthClient/FoliageSelection.luau": {
+      "bytes": 2629,
+      "sha256": "d1ae0998172d83d579874490d332917bf782ec5582daf1a22fa0b7d02ce07c04"
+    },
+    "StarterPlayerScripts/EarthClient/FoliageSettings.luau": {
+      "bytes": 6659,
+      "sha256": "55d121eb6ba27e4b5983015203ead1e2e3f5c9aa94af07e4715e6023398b75f7"
+    },
+    "StarterPlayerScripts/EarthClient/FoliageStress.luau": {
+      "bytes": 12102,
+      "sha256": "e1d13fdfe891eb203901288c1ff1c7e649a83544303ce2cbebb713055f9dca2d"
+    },
+    "StarterPlayerScripts/EarthClient/FoliageVariation.luau": {
+      "bytes": 5825,
+      "sha256": "5d8a055c6533c34918de61aaf95f0c9ed26e46e1743bbff38cf2096bfd2cb5dd"
+    },
+    "StarterPlayerScripts/EarthClient/FoliageVisibility.luau": {
+      "bytes": 4993,
+      "sha256": "ba6819c3de7e6c392be77f55bab3cf19664358fc1ebe46ec70e2637224731161"
+    },
+    "StarterPlayerScripts/EarthClient/ForestStreamer.luau": {
+      "bytes": 5320,
+      "sha256": "fff8276d9238ed3a8b76d37b9905fde754340cce96921b0f370e49b3ce59f302"
+    },
+    "StarterPlayerScripts/EarthClient/WorldController.luau": {
+      "bytes": 1230,
+      "sha256": "3497125d8a5057968aa1a2f1c73a887f8e7bed703d84efd01c5fcca183efa1a6"
+    },
+    "aftman.toml": {
+      "bytes": 131,
+      "sha256": "5a5f1a8a54e63f4466553d55de5adcfdfe131694eb3730c3bc13ba68d7f49009"
+    },
+    "benchmark-results/20261008-173614-cb470bfb-88b1-44f6-a816-d62946fa7fd0-assessment.json": {
+      "bytes": 2178,
+      "sha256": "a4aca87aae7d77e3b6c82d86059cf202dd77c81adbb7b562c70bd053431debaa"
+    },
+    "benchmark-results/20261008-173614-cb470bfb-88b1-44f6-a816-d62946fa7fd0.json": {
+      "bytes": 16270,
+      "sha256": "34a40e56c5b8ba08dcd7190d465d329e237149cd5ae4e00421c76bb3c66bc01c"
+    },
+    "benchmark-results/20261008-182728-25e08fb6-e4d6-4dda-8416-9f3e0c7c3ff8.json": {
+      "bytes": 58372,
+      "sha256": "16dfd5121e3bf6712e58fed10824475533f5f8b5dafd7f0bf727f95380f2fa0c"
+    },
+    "benchmark-results/20261008-191628-ebdafed6-8bdf-4955-874d-efcecf7008a7.json": {
+      "bytes": 61747,
+      "sha256": "689b93d09746269658fb07939ab4ec3e90ad249872174c21a30f18df75ed9692"
+    },
+    "benchmark-results/20261008-195236-4b793ebb-9c82-4081-8ac8-9db5fd12c7e5-assessment.json": {
+      "bytes": 1182,
+      "sha256": "20e198d96a104643b7fb713cfab867395e1ad552574a3396049f7adba1140025"
+    },
+    "benchmark-results/20261008-195236-4b793ebb-9c82-4081-8ac8-9db5fd12c7e5.json": {
+      "bytes": 25410,
+      "sha256": "deb7c137b0e58cb7fe2a689c6e1eaecaef871a042a64b5f2fd060b86e7951b6a"
+    },
+    "benchmark-results/20261009-165954-c4bd903d-5126-43e3-8015-e12c35281ef8-assessment.json": {
+      "bytes": 1216,
+      "sha256": "06ab6d02aac0fe1ceeb57e6cb7bbab5abd56d78dc59c1298708d02c3135ae37a"
+    },
+    "benchmark-results/20261009-165954-c4bd903d-5126-43e3-8015-e12c35281ef8.json": {
+      "bytes": 23175,
+      "sha256": "544659a9227d04e745ce3ceee026efe5b1da8ba1d8bceb550823006b4d8db175"
+    },
+    "benchmark-results/20261009-174306-63949200-71ba-4d1e-97cd-34ad92803c72.json": {
+      "bytes": 28047,
+      "sha256": "4387c3b446df7c0386f97c0f3d3cf0cee6455d7b782094983c3716426197d484"
+    },
+    "benchmark-results/20261009-175509-032db43a-aff0-42dc-aceb-821ba7d23931.json": {
+      "bytes": 28721,
+      "sha256": "24c884ce94cbe9e153fd46fe02e0b26bac80f8758ba211702814a7ec35cc6962"
+    },
+    "benchmark-results/20261009-175509-streaming-assessment.json": {
+      "bytes": 941,
+      "sha256": "d85cc1ee00e3ec03729797e8591366a3aacdeb4b71730a14de994107b6d6882a"
+    },
+    "benchmark-results/20261009-202738-de059228-caf7-467e-8418-f6ef50a0f0e3.json": {
+      "bytes": 37807,
+      "sha256": "444f0673469f85d7d56afc72df449e9ef596c1c63a07e08315313efd621ce160"
+    },
+    "benchmark-results/20261009-202738-persistent-assessment.json": {
+      "bytes": 1015,
+      "sha256": "5b69bd8e979d54e6df2a5a27dedc7475ab04d1a694a355799c1fd4fa51a86847"
+    },
+    "docs/ATTRIBUTION.md": {
+      "bytes": 3175,
+      "sha256": "6e23d64cf62268557ca2e69cc07e489f0e3fec08b1d521cf65ba759838cf8f01"
+    },
+    "docs/GALLERY.md": {
+      "bytes": 1287,
+      "sha256": "d471c9142db1c1354cf8e36ac2051013ab271f33d84f7195cf3b9dbc5795db36"
+    },
+    "docs/PROJECT_STATUS.md": {
+      "bytes": 4506,
+      "sha256": "8a40d2027aac171f55be6fa40c8fdf08df8d8564ca7e0cd9b60762d83d96b812"
+    },
+    "docs/PUBLISHING.md": {
+      "bytes": 4393,
+      "sha256": "80d4e2a3470b9d40b43a022fd89be1995f892ebed88238bfa054d15189cf77df"
+    },
+    "docs/REPOSITORY_CONTENTS.md": {
+      "bytes": 4270,
+      "sha256": "91b9eed2fc08070b605c8b989536f28dc15b5c81bf36d02ae1a903ef69c8e6bf"
+    },
+    "docs/forum-post.md": {
+      "bytes": 1219,
+      "sha256": "644805a90f7f43bba48c8d498df2427b58d2ecd91dfd9acd2526917331e60a4c"
+    },
+    "docs/upstream/README.md": {
+      "bytes": 1759,
+      "sha256": "e39c8e5b41c1e386a90f3cd18d225d63c6e061400d6e272ee697037a4bbf4a89"
+    },
+    "earth.project.json": {
+      "bytes": 1354,
+      "sha256": "b1c383bf40d3edf2eb012edd2e5716453b7a53b6d44ce281283777512521e6d7"
+    },
+    "images/image0.png": {
+      "bytes": 2512386,
+      "sha256": "1cb4774ad153515ec8b16561bfccafbc66bb10ccaf4945746683554080d710b7"
+    },
+    "images/image1.png": {
+      "bytes": 2309953,
+      "sha256": "6f18bba6304d80ddc5f7e38f3cd19e54ce1e2e1fc6c906fc83ef524b314dbea4"
+    },
+    "images/image2.png": {
+      "bytes": 2516845,
+      "sha256": "fb131ac3e3e36ab4f6511a1795d2e5afa925a7fc3561af84e2722da152195d66"
+    },
+    "images/image3.png": {
+      "bytes": 2569067,
+      "sha256": "6d176089d61294e9bf4eeda9098e8e85f192be7e21e11c0ab95a33c4d8b47b09"
+    },
+    "images/image4.png": {
+      "bytes": 2680254,
+      "sha256": "35c47b603aaf2bf45ce948387a5b62775a574fb3eed3bea04a8d4c8b74ae713f"
+    },
+    "images/image5.png": {
+      "bytes": 1995113,
+      "sha256": "e932c941d948b827b9af863f0b0f61c315f3880e5da811ad5ffb519459d04cbd"
+    },
+    "images/image6.png": {
+      "bytes": 2256478,
+      "sha256": "401ea43d06e4b5d8f8273df92ce1ae5b9caf7e062488ede982d642aaa806fecb"
+    },
+    "images/image7.png": {
+      "bytes": 2411880,
+      "sha256": "2ac236b270da9a2d583396e41b196fac56c66d87750d9422547f0d90b9d00e00"
+    },
+    "jest.config.js": {
+      "bytes": 853,
+      "sha256": "056717d97ffa77ac0e25ed2c1d7df5f447a7874e42907d21e41e48a0c34ba086"
+    },
+    "package-lock.json": {
+      "bytes": 245360,
+      "sha256": "ecfcaa2af99fe0a68f0e12464393310e5b098c040346a11b46380db458dc2053"
+    },
+    "package.json": {
+      "bytes": 2048,
+      "sha256": "a4fa435ac20d9eea0bdd889dfa39e4ae8f807c9de24d58d4afdb4c22bcea5458"
+    },
+    "prototypePlace/README.md": {
+      "bytes": 1773,
+      "sha256": "61ab4b5d2040cb7243d6b4be2923d1d497aae3c7a3fc84e31b54caf499eddf3f"
+    },
+    "prototypePlace/prototypePlace.rbxl": {
+      "bytes": 1646343,
+      "sha256": "b62255c22f7f542b853d46837cddd4a9c1c9c17560b4c8fef8f724407d74fd2c"
+    },
+    "resources/Roblox Procedural Earth Terrain System \u2014 Project Summary.md": {
+      "bytes": 18732,
+      "sha256": "1d30b14b3d808c81981748d7041b843f361507964c8912e3087d43aff258d9ea"
+    },
+    "resources/foliage/Foliage1_diff.png": {
+      "bytes": 5620,
+      "sha256": "a4b992339566ae089f801fa59eef7ed58316c724548b4b018ee97eabd9b7bdbe"
+    },
+    "resources/foliage/Foliage1_nmap.png": {
+      "bytes": 1532,
+      "sha256": "43eb9635ea93e46338caaf470c6fc8ea579cca05ad722f0978f95c4f8b3b2c30"
+    },
+    "resources/foliage/Foliage1_spec.png": {
+      "bytes": 223,
+      "sha256": "a696a5626629823b4467548ee7d0e0da22f97063f35195212fd342aa799a4bdf"
+    },
+    "resources/foliage/Pine_1_Inner.mtl": {
+      "bytes": 297,
+      "sha256": "e9175db07ec59616467d4e5d729fd608f0593cf3ffc86d27460b454ccbbeaf9c"
+    },
+    "resources/foliage/Pine_1_Inner.obj": {
+      "bytes": 40573,
+      "sha256": "cba04edcc5cc8e14d6433634360c7891067df959fb90f1f825ba148e3742d8f7"
+    },
+    "resources/foliage/Pine_2_Inner.mtl": {
+      "bytes": 297,
+      "sha256": "e9175db07ec59616467d4e5d729fd608f0593cf3ffc86d27460b454ccbbeaf9c"
+    },
+    "resources/foliage/Pine_2_Inner.obj": {
+      "bytes": 34744,
+      "sha256": "7a134870221a65f85b3a0bbbe775d7181c6d4c3885968c87a69102d79ea59ea7"
+    },
+    "resources/foliage/Pine_3_Inner.mtl": {
+      "bytes": 297,
+      "sha256": "e9175db07ec59616467d4e5d729fd608f0593cf3ffc86d27460b454ccbbeaf9c"
+    },
+    "resources/foliage/Pine_3_Inner.obj": {
+      "bytes": 30283,
+      "sha256": "976363d7137d5b64c3b5ed1b076e6add02fe7042a39b93c54769c9b6f9faeb14"
+    },
+    "resources/foliage/Pine_4_Inner.mtl": {
+      "bytes": 297,
+      "sha256": "e9175db07ec59616467d4e5d729fd608f0593cf3ffc86d27460b454ccbbeaf9c"
+    },
+    "resources/foliage/Pine_4_Inner.obj": {
+      "bytes": 10454,
+      "sha256": "780fa239e9d291de4483acc9f32ad6018336c7da8a3523118d8ea481cda7395e"
+    },
+    "resources/foliage/Pine_5_Inner.mtl": {
+      "bytes": 297,
+      "sha256": "e9175db07ec59616467d4e5d729fd608f0593cf3ffc86d27460b454ccbbeaf9c"
+    },
+    "resources/foliage/Pine_5_Inner.obj": {
+      "bytes": 15594,
+      "sha256": "5f4e2b07410e090ee8f35812defbf0a7e055a9f3953b6304579ec070151ffdb2"
+    },
+    "resources/foliage/export-transforms.json": {
+      "bytes": 1581,
+      "sha256": "4b85a91fd8de72e957ac6565f3292277310b94e3ab255840002a8409db9ce06f"
+    },
+    "resources/terrain/alps-forest-patch-source.json": {
+      "bytes": 865416,
+      "sha256": "1368dbbb0952640e9f9ef1680135a405e067f59acbbaaf50909a2d0dfd066691"
+    },
+    "resources/terrain/alps-forest-patch.json": {
+      "bytes": 7592,
+      "sha256": "b944c2626761debb84c5ebf36622e419002fe13c6aca217d6f734e3608b48434"
+    },
+    "resources/terrain/alps-forests-20km-source.json": {
+      "bytes": 17171666,
+      "sha256": "aa9274dd05640fea4796974e58f27202782eb3e7e956db6fd06cbdbe179203ac"
+    },
+    "resources/terrain/alps-forests-20km.json": {
+      "bytes": 3661990,
+      "sha256": "a79df5d632c288f803f6ce86266a2818c0d93077829d3a5eee9b58bc8df75fbc"
+    },
+    "resources/terrain/alps-stream-layer.json": {
+      "bytes": 112236,
+      "sha256": "3b528268b23a2bf28a887697caa580d82d6c0594b463044f204cc2973dfcd648"
+    },
+    "resources/terrain/alps-streams-10km-layer.json": {
+      "bytes": 1498958,
+      "sha256": "c5f3abdd83be575771bc47aa75be08fc1021394a4992de0dc666df937bb7ec5f"
+    },
+    "resources/terrain/alps-streams-10km-source.json": {
+      "bytes": 2072801,
+      "sha256": "6893692cd9a7e9b64e2c860162fb88189a7b445daeab22177c4841ae07f296c4"
+    },
+    "resources/terrain/alps-streams-20km-layer.json": {
+      "bytes": 7497199,
+      "sha256": "ca5a7bd7d1e61f5f6877cce7464d19b697f96bf549f83274b0d0b39fee95d202"
+    },
+    "resources/terrain/alps-streams-20km-source.json": {
+      "bytes": 8343651,
+      "sha256": "70ff4264607ec5922cb2647739f1f706b00a1ebea0158e33cf5503786253a391"
+    },
+    "resources/terrain/alps-streams-5km-layer.json": {
+      "bytes": 400822,
+      "sha256": "9a6205619dcc811a02c1636406df962c60ba539872719827cff39f808f445af0"
+    },
+    "resources/terrain/alps-streams-5km-source.json": {
+      "bytes": 626013,
+      "sha256": "3507808a0b73050adc0ce5ee93dc1da1ea2a4dc6727f691511a465e5db46c4a4"
+    },
+    "resources/terrain/alps-streams-source.json": {
+      "bytes": 132916,
+      "sha256": "bd984224e01025bebbefca8698137000d57fd8a10d2976cb5daf948ffae68f23"
+    },
+    "resources/terrain/rainier-dem.json": {
+      "bytes": 1682,
+      "sha256": "2b5163f2a1fe27c54915f1dbc6ca3f75a1f81c9313398736a923ee36fe4b8453"
+    },
+    "resources/terrain/rainier-dem.tif": {
+      "bytes": 66342,
+      "sha256": "622063affecc4e5d650648d995c197e7f7255255f575e04750aa039996f29218"
+    },
+    "scripts/prepare_showcase.py": {
+      "bytes": 9566,
+      "sha256": "64cb0b26046345143f21360aa4f344e3c5559f7d619a99f7db38324fee7d8d5e"
+    },
+    "src/__tests__/bridge-service.test.ts": {
+      "bytes": 5435,
+      "sha256": "8dad8be7bc095ece274f337c5119d40020ac63c121971e13124c197c1ce6ede2"
+    },
+    "src/__tests__/foliage-benchmark.test.ts": {
+      "bytes": 1181,
+      "sha256": "114ed949c0105574e52816aab42482715447c9c2aae71046508ae4c4613cca5f"
+    },
+    "src/__tests__/http-server.test.ts": {
+      "bytes": 7746,
+      "sha256": "c14352418603b7b8af50633e629c17cff56d63847e588f0353ff9fb09e280e68"
+    },
+    "src/__tests__/integration.test.ts": {
+      "bytes": 7875,
+      "sha256": "67c921af47b7f86a158d7407111b5a6b4f3231d125fd4db80244da7bd8016ecd"
+    },
+    "src/__tests__/smoke.test.ts": {
+      "bytes": 2888,
+      "sha256": "9cc2b2885bd12b360bd7a3283911f650a86b90778a8c584f44eb21ecc4014d71"
+    },
+    "src/bridge-service.ts": {
+      "bytes": 2949,
+      "sha256": "fa90dbfea6d2e60626a31a84a1cb5d667392418a929a6bf2710705689e6bb107"
+    },
+    "src/http-server.ts": {
+      "bytes": 17068,
+      "sha256": "1b895f3ea5cb38b01837e5f3b16c4b1dd87188a444954d814ef19fd9fac3e7af"
+    },
+    "src/index.ts": {
+      "bytes": 44484,
+      "sha256": "ccb8c87ed1d073811a10805a37a4c034a4e9c8f94be11801c3564d9243fa2b5d"
+    },
+    "src/tools/index.ts": {
+      "bytes": 18401,
+      "sha256": "c8045e8529c627448af6bb580a95be19692fae57a480d96c08d87f360915e7fb"
+    },
+    "src/tools/studio-client.ts": {
+      "bytes": 655,
+      "sha256": "87babdba9ef4e63776defb734ae7134323ad46aca0be71e5d8831595d208b85c"
+    },
+    "studio-plugin/FoliageBenchmarkBridge.rbxmx": {
+      "bytes": 107925,
+      "sha256": "8c0ffa0cab3b312a1389caf34af06a61ae940cc53665c6213bafd3daed078f59"
+    },
+    "studio-plugin/INSTALLATION.md": {
+      "bytes": 4802,
+      "sha256": "0bb0648c3e161a8dcb7016582ac21309785f61340799b246bee3ecfa480ebbb3"
+    },
+    "studio-plugin/MCPPlugin.rbxmx": {
+      "bytes": 103049,
+      "sha256": "b160f358f154ab2405be5032560489b6ff732cfacba2af65ea7c4a4f9b9b0154"
+    },
+    "studio-plugin/default.project.json": {
+      "bytes": 83,
+      "sha256": "28d5f67643c21b0331d5a1fccc09482a86f70b026a551552d14e7e0cf45c409c"
+    },
+    "studio-plugin/plugin.json": {
+      "bytes": 259,
+      "sha256": "4357cfa3f94879c93acfe70917091648763ac9a2d27af996dc2df9ce0e466f5e"
+    },
+    "studio-plugin/plugin.server.luau": {
+      "bytes": 107518,
+      "sha256": "3acc4bb244eaa52805774159113aaa4a50dc336abdad091a7fd27f75835d7239"
+    },
+    "tests/luau/appearance.luau": {
+      "bytes": 9702,
+      "sha256": "0f6920a6d3c314116c62f4dd12eaea2c636135695bce0da5249227cb9d6e0399"
+    },
+    "tests/luau/benchmark_plugin.luau": {
+      "bytes": 2174,
+      "sha256": "986aaf5fc04af50762a4e04d1070d0fae2a7fac273a37b2df6dfe14e2c987d03"
+    },
+    "tests/luau/benchmark_stats.luau": {
+      "bytes": 753,
+      "sha256": "90c58f770434dad914e7671bab6be1e6816aa8d1b44b7a5b0c2778cdf282e866"
+    },
+    "tests/luau/build_profile.luau": {
+      "bytes": 9103,
+      "sha256": "f89f4893d971a20cea6a50af59ba30c40c97c57b6f759e2aa6ef4d19053a6878"
+    },
+    "tests/luau/canopy_batch.luau": {
+      "bytes": 3346,
+      "sha256": "91543fc061eb63d606f9ad1dca267afdc6186c57a4cc428fcb7bdc6af1bdd63b"
+    },
+    "tests/luau/canopy_mesh_builder.luau": {
+      "bytes": 6170,
+      "sha256": "7ed2c6ca1a080c511d89e880ee6aad6203a5d8d3e05aee0552c7dde49e38bd6a"
+    },
+    "tests/luau/canopy_stream.luau": {
+      "bytes": 9112,
+      "sha256": "1377465664109c374a07e07db7ef0c509fa093268164fe20484dc320d46f23b4"
+    },
+    "tests/luau/canopy_trial.luau": {
+      "bytes": 14575,
+      "sha256": "d62038a31433129f7f805c8d1e858383bdd509edcb1ca424b69fe76322fe328d"
+    },
+    "tests/luau/client_setup.luau": {
+      "bytes": 2260,
+      "sha256": "7075749f320f504f52f1cb64ade9f47a2a80b1514ab3cd469d3dfbaf4ddafa4d"
+    },
+    "tests/luau/compute_profile.luau": {
+      "bytes": 17359,
+      "sha256": "689139b76873e9e2ed9cf18a81c388b4004318cdc6852273bb9d12dbe58a9be7"
+    },
+    "tests/luau/e2e.luau": {
+      "bytes": 16981,
+      "sha256": "940ecb7d11332d98ec8ce3e75af3487a82621cbcda99989e1b44e32c2f4da783"
+    },
+    "tests/luau/elevation_service.luau": {
+      "bytes": 32078,
+      "sha256": "ee2e07d18be18d4ccd6ae54ac2f9d372e97f896ba9ff1c267df2fb8b25396e4c"
+    },
+    "tests/luau/fixtures/ConstrainedTriangulatorLegacy.luau": {
+      "bytes": 5673,
+      "sha256": "0b562d28a35b4fddea6e7ace2f765a71bba711cef1e18bd3ef7e414460a549ee"
+    },
+    "tests/luau/fixtures/FoliagePlacementDensity4x.luau": {
+      "bytes": 9692,
+      "sha256": "0590f3bf87663e4ee9aac06ec77ae9ef7fa7de9327bec0b6510e919df0f84383"
+    },
+    "tests/luau/fixtures/FoliagePlacementLegacy.luau": {
+      "bytes": 3695,
+      "sha256": "0e37656deb8e6faed2a3bc6d2535766f5d66cc51346f03b5131b64b35503d76f"
+    },
+    "tests/luau/fixtures/forest_hash.json": {
+      "bytes": 293,
+      "sha256": "71041367de8456d79755848123d122e5f13287768919dbfc159ceb77c4be1e90"
+    },
+    "tests/luau/fixtures/water_network_full_scan.luau": {
+      "bytes": 7940,
+      "sha256": "20c23a2afadea76c2917c53f3468990ab93c482ec6963e1a1fa340ead7693d8b"
+    },
+    "tests/luau/foliage.luau": {
+      "bytes": 2922,
+      "sha256": "42a8dac6cc2c0531099a6896f7dae7edf6562ad673475331de95eee9648117b1"
+    },
+    "tests/luau/foliage_benchmark.luau": {
+      "bytes": 6362,
+      "sha256": "7b244ee07a85c62b9b0a1af487ee72a0eab0ea2cbe7c284957cb384051cd0980"
+    },
+    "tests/luau/foliage_client.luau": {
+      "bytes": 26922,
+      "sha256": "6c3740e9e6d6763622e21c4f039dffb025614300d3ec6d6cc8479255e2197779"
+    },
+    "tests/luau/foliage_density.luau": {
+      "bytes": 4679,
+      "sha256": "f7bd2028465f138ec89797c898b6a38a60957ab25cf690160f517251ecd10f03"
+    },
+    "tests/luau/foliage_grounding.luau": {
+      "bytes": 2226,
+      "sha256": "47922dc0731c0b29c2ce0085ef2ebffbabc82aece290b4ea5ad6a87e9cd50123"
+    },
+    "tests/luau/foliage_optimization.luau": {
+      "bytes": 6377,
+      "sha256": "b4ab93d9358ce81a1af6704236ecc79e35c61571e7ec4442b79b86d85e374a54"
+    },
+    "tests/luau/foliage_pool.luau": {
+      "bytes": 3460,
+      "sha256": "eb5b72ae1c09bb8d1e32addea827330078d9fcd062cff84e4e5c36ae5f68ab7d"
+    },
+    "tests/luau/foliage_selection.luau": {
+      "bytes": 1218,
+      "sha256": "4a1e6280bba8c4c9511d9b29f20808fe2a6760b0d9adb8fa286552ff015b4630"
+    },
+    "tests/luau/foliage_stress.luau": {
+      "bytes": 7057,
+      "sha256": "af08d08742c2b531e198ac1a089eb1a5af5cc3c1dab5c93a4d6cc0c30c8fd0a0"
+    },
+    "tests/luau/foliage_transport.luau": {
+      "bytes": 1981,
+      "sha256": "bea8830dc4917b9fb4aef44e48eb3ff32023c444a72d5c40dfd2b038f2b54376"
+    },
+    "tests/luau/foliage_variation.luau": {
+      "bytes": 5087,
+      "sha256": "6e0484e5b0fee623acc20fc3f5770faf0adb8904175983550d452bd43c062e32"
+    },
+    "tests/luau/foliage_visibility.luau": {
+      "bytes": 3374,
+      "sha256": "96c17998293f9f93d457b68b443703cd63f4da28aa2eac432ffd6f6b60bec12f"
+    },
+    "tests/luau/forest_patch.luau": {
+      "bytes": 6047,
+      "sha256": "8d4597348be31c35628b7be782b55f43fe694fceecf786a33c19f9804a7c4f09"
+    },
+    "tests/luau/forest_region.luau": {
+      "bytes": 12658,
+      "sha256": "344e1a5cd1ac39ad56b1d3e4fb6f3c4b2df80ee955130a775d28870b104b05e1"
+    },
+    "tests/luau/irregular_terrain.luau": {
+      "bytes": 8413,
+      "sha256": "1dc2c67bdeb998c15429a0e374a67d58e4d4824949a3b5d88597e306aa4ad4da"
+    },
+    "tests/luau/large_region.luau": {
+      "bytes": 3051,
+      "sha256": "93cc3e98945d0211979a23383d49badf5d688d2ac731819bcecb17756d339683"
+    },
+    "tests/luau/material_rendering.luau": {
+      "bytes": 27180,
+      "sha256": "a3322f7b452742ebc1dc447e43ed79f2256a64b688e0b0a9791f4a7e16eb0196"
+    },
+    "tests/luau/mesh_shading.luau": {
+      "bytes": 13449,
+      "sha256": "c8602fe7c88b1f1e2fc64db8fa5e8be3d5ba5d58235ba290ec6d6b78d75b1710"
+    },
+    "tests/luau/pack_prefetch.luau": {
+      "bytes": 3107,
+      "sha256": "522bdddf28817163f35b4351e6d8794b89325d109bc70d1e26a6eca488086cda"
+    },
+    "tests/luau/parallel_foliage.luau": {
+      "bytes": 4882,
+      "sha256": "79f1b6a5d50a307838166bed9ef459a6f448839a804eef0ce12353f42395cda2"
+    },
+    "tests/luau/source_subset_batches.luau": {
+      "bytes": 3015,
+      "sha256": "ae1cfb0ef4a2183e3ad55c84d5a64f36f61049d515780bcd8664253c87d002f8"
+    },
+    "tests/luau/stream_presence.luau": {
+      "bytes": 3879,
+      "sha256": "c63d3b0189f885c1fd4c38a5223478a7bc92f24250117d2fb89d2f4da43e71f6"
+    },
+    "tests/luau/streams.luau": {
+      "bytes": 16352,
+      "sha256": "42aa4a117a5a5bf66140f2d74c695520496966f4aa07d88dcdefa681f58e16a7"
+    },
+    "tests/luau/terrain.luau": {
+      "bytes": 11707,
+      "sha256": "1493ccc1260b23096ec0c5ce07253b39fdfb3aceeea5a52edc8b003d418979df"
+    },
+    "tests/luau/triangulation_optimization.luau": {
+      "bytes": 10310,
+      "sha256": "8b3bc8ef97e418f6752f067283d3b892538924785d29653f3bd33e4e3c80a7eb"
+    },
+    "tests/luau/water.luau": {
+      "bytes": 16609,
+      "sha256": "63a894b1ef59de54f270235374cb8f14c97a7ac6852b5718914e322694139a75"
+    },
+    "tests/luau/water_colors.luau": {
+      "bytes": 8471,
+      "sha256": "9ad9301d67faba69197e26892d29b6a27b36a2a02ca25cb8eb30c597b50e6af4"
+    },
+    "tests/luau/water_credit.luau": {
+      "bytes": 3219,
+      "sha256": "84accab8b25aa55cc75dd254cf8190a80b59cd0099db7374ebfdee96cca77e09"
+    },
+    "tests/luau/water_network_colors.luau": {
+      "bytes": 6317,
+      "sha256": "e658484a728c465f8c2ef67cc8074854bf3955c0cc74a8e6f4445c698edc54f5"
+    },
+    "tests/luau/water_pack_prefetch.luau": {
+      "bytes": 4349,
+      "sha256": "547d50a3c41a9bf3a781d5dda7e01b74a478a6352112d6130da5c50081959e1a"
+    },
+    "tests/luau/world_client_startup.luau": {
+      "bytes": 4085,
+      "sha256": "3a01b6d4b57aa2db8fcb29aff5c0d725d0cd85b3b9552acdfa72fa5f79ed7ca0"
+    },
+    "tests/luau/world_lifecycle.luau": {
+      "bytes": 23707,
+      "sha256": "4e33097c4452104814199041ba8c6e7d6f324e88a81c8c023e3bfbac6b59b3a4"
+    },
+    "tests/luau/world_revision.luau": {
+      "bytes": 3352,
+      "sha256": "d91b1a507ffdf98f0b7771dda309b4833c41fb6374e7982c5083a1802b777635"
+    },
+    "tests/luau/world_summary.luau": {
+      "bytes": 4899,
+      "sha256": "dbb4d75078fecd67a7810b75036c99df195355922f2b8496530b5b01e9493287"
+    },
+    "tools/terrain/.gitignore": {
+      "bytes": 27,
+      "sha256": "8116ba69093893f473719f5dd600050260a5bc83525a9f8dc8c758f1b4222d48"
+    },
+    "tools/terrain/DUAL_COLORING.md": {
+      "bytes": 8944,
+      "sha256": "a3423b4f855ab48fd97cdc6f57bfdece5ba44339774b738a81b4c2178558e77f"
+    },
+    "tools/terrain/MATERIALS.md": {
+      "bytes": 13008,
+      "sha256": "edc6cdcbfb1d3228e6cfa19ad952c1a4c3f1eb38c3c6d2beb1c110aad8fba336"
+    },
+    "tools/terrain/README.md": {
+      "bytes": 68575,
+      "sha256": "2ceec77ca36166afce0f762efbf2709afcb6b819eeaf680e477e3394a0b6f7b6"
+    },
+    "tools/terrain/RESOLUTION.md": {
+      "bytes": 12882,
+      "sha256": "020a17b1b398db5537a167a692e0bc09df45f5741ff6ca5146ea0d49f27dd353"
+    },
+    "tools/terrain/WORLDS_AND_FOLIAGE.md": {
+      "bytes": 129274,
+      "sha256": "c9be4313e19f247499909e8eb3eaf5d2381a2d7dfe0531ab67374dfecd48d14c"
+    },
+    "tools/terrain/benchmark_bridge.mjs": {
+      "bytes": 544,
+      "sha256": "682d1d4dfdc4d036937913d5d5858a3ceaff99826703f45fdd932f5a07767c17"
+    },
+    "tools/terrain/build_benchmark_plugin.py": {
+      "bytes": 1182,
+      "sha256": "8612d714d083fc16823b353dff5ec4152b36c90e1ae6d53099ba6a0c6186166a"
+    },
+    "tools/terrain/build_forest_patch.py": {
+      "bytes": 3472,
+      "sha256": "a9c4126d98c80dab7c247063c09eef6ac9dbc338b38c2bcb2c19630223c98daf"
+    },
+    "tools/terrain/build_forest_region.py": {
+      "bytes": 7282,
+      "sha256": "1a4cf0db57789c933fb669b953b8a2e31dd78a630b570c5489fd67ec6c6109e4"
+    },
+    "tools/terrain/build_stream_prototype.py": {
+      "bytes": 6674,
+      "sha256": "c8db8bdd13056ee11e32a18e34eaf7018ecb85ee2a2dfd861524d51a7cd0c6b7"
+    },
+    "tools/terrain/cloudflare/.gitignore": {
+      "bytes": 22,
+      "sha256": "479911e39ac1196fc419bba7a8a51adb354844534e6ad4d3325abb2b2bc376f8"
+    },
+    "tools/terrain/cloudflare/ON_DEMAND_SETUP.md": {
+      "bytes": 6193,
+      "sha256": "24c729054726f28b9ce1be0248020b1ff012b4a4a226a1c9aa181037436ea462"
+    },
+    "tools/terrain/cloudflare/README.md": {
+      "bytes": 23497,
+      "sha256": "5d561d7eb7edcb774978db94a8023d7b02b8ab3f6f79a02eac8da3db76fa6309"
+    },
+    "tools/terrain/cloudflare/headers.txt": {
+      "bytes": 422,
+      "sha256": "691617194d7b833a7f7c6683c7a75f9f605e25284c9e5eb80595d1e6257fa2c2"
+    },
+    "tools/terrain/cloudflare/package-lock.json": {
+      "bytes": 49484,
+      "sha256": "d03298333393fcee2b0580edd3ed02063d6cb753e0042d24b362a76fc088d51c"
+    },
+    "tools/terrain/cloudflare/package.json": {
+      "bytes": 584,
+      "sha256": "5b24726ebcc7bce82ddcc6a65e31f150c275ada80ca1f0b9dd3fd789ac6bc104"
+    },
+    "tools/terrain/cloudflare/wrangler.json": {
+      "bytes": 332,
+      "sha256": "32c18829a30bd6027ac2c56b7085749e49cb392cdae474b9e83a66b325464f66"
+    },
+    "tools/terrain/export_cloudflare.py": {
+      "bytes": 4764,
+      "sha256": "3816785e2c8c9a29b4b040036bd14f86fa4278f78dd0193e76b3e82f8e84a816"
+    },
+    "tools/terrain/fetch_dem.py": {
+      "bytes": 8479,
+      "sha256": "ee0c1467ce2b30e2b574b124293cd0f6d73f1edf540c83fd4ad596ca9af254e8"
+    },
+    "tools/terrain/import_canopy_geometry.py": {
+      "bytes": 3431,
+      "sha256": "deaf6b46c0294aaa2879881e9ed6f23d58be248c3d48ec5d0c7a967c2161ea2d"
+    },
+    "tools/terrain/ondemand/.dockerignore": {
+      "bytes": 70,
+      "sha256": "dde3190f0c3fdb4b706949804c503ae15596e8d4c5c0e7e94085c8270cbd5ac9"
+    },
+    "tools/terrain/ondemand/.gitignore": {
+      "bytes": 81,
+      "sha256": "c6391b2acb3c9640dc7861b4eea69705b1b8c88bc8b2fef1f61a139601c622c8"
+    },
+    "tools/terrain/ondemand/Dockerfile": {
+      "bytes": 463,
+      "sha256": "1ac9908b3a75c256c4bb94f7598d4b61f6313d95872ee7b0838353fe55498fa1"
+    },
+    "tools/terrain/ondemand/README.md": {
+      "bytes": 15637,
+      "sha256": "ab2f7d5efecd93215e77d6afcf95b4f33d627fe095837bfce3ed72ccccf237c2"
+    },
+    "tools/terrain/ondemand/WATER.md": {
+      "bytes": 17380,
+      "sha256": "a2ed90ce09eabc6656ccf98f3427ce2d71aad304c583f223a41c87589f580a46"
+    },
+    "tools/terrain/ondemand/check_endpoint.py": {
+      "bytes": 16373,
+      "sha256": "a0b826e915d60faaea06f20188eaf121fb84ab81add9b8ff677efbd360405efb"
+    },
+    "tools/terrain/ondemand/manage_world.py": {
+      "bytes": 2871,
+      "sha256": "6ca125959dea2d1348d113377ac6c6cdeaa10960ab80e452d5bec8a487f2bce3"
+    },
+    "tools/terrain/ondemand/package-lock.json": {
+      "bytes": 49882,
+      "sha256": "4098af2023c4e95b68972782e98744013e5095258f61d68bea681183a6bf1467"
+    },
+    "tools/terrain/ondemand/package.json": {
+      "bytes": 498,
+      "sha256": "4cd08bf923ff8268b8dc3823b3e3563b0e232e3747076e619d4639796481c11b"
+    },
+    "tools/terrain/ondemand/processor/appearance.py": {
+      "bytes": 5817,
+      "sha256": "336fadf715cd2ff5882e03067f70d0ee2f856388eac3e110fbd54853fb1af304"
+    },
+    "tools/terrain/ondemand/processor/contract.py": {
+      "bytes": 3535,
+      "sha256": "d116e14e32c3f70b1a31f601600892add3896ee5de5bce954ccbb67bdf5ba00a"
+    },
+    "tools/terrain/ondemand/processor/prepare.py": {
+      "bytes": 3513,
+      "sha256": "7df936c2c2ad5040051da31b37b48e4a014fd56ca1e0608e91e0b0b25801632a"
+    },
+    "tools/terrain/ondemand/processor/providers.py": {
+      "bytes": 8664,
+      "sha256": "459ec4a5fa9978ae41e0b67236ae2a3aa51b8e40f1cc6fcad806af3c466c9e4b"
+    },
+    "tools/terrain/ondemand/processor/requirements.txt": {
+      "bytes": 44,
+      "sha256": "e83779d59079ac2c059c7a502659fb6efd3c81807edf31f930cd8bd9ebf220ad"
+    },
+    "tools/terrain/ondemand/processor/server.py": {
+      "bytes": 3121,
+      "sha256": "e6acae66e064715ae7fc4922e1b21fc25fd67ba5c07dc01f12b0bc17a33b617c"
+    },
+    "tools/terrain/ondemand/processor/test_appearance.py": {
+      "bytes": 10521,
+      "sha256": "39076d0145458ecf398b6376b706bc45cf556081df5b2decb091ff40f3e3bc0a"
+    },
+    "tools/terrain/ondemand/processor/test_processor.py": {
+      "bytes": 7052,
+      "sha256": "abe8c848b5d111d8384279df635b8ac1d13a1e06969b00402be91d246786b2c7"
+    },
+    "tools/terrain/ondemand/processor/test_resolution.py": {
+      "bytes": 8052,
+      "sha256": "8fd18bc7a80c54c9ca9b40e56ab9451d07c9a35475a4c7ab20d824d1466ddcf8"
+    },
+    "tools/terrain/ondemand/processor/test_water.py": {
+      "bytes": 6064,
+      "sha256": "696673f1a8dd3aecf55830b083fbfd57928a97f9c88c14915f466684814af010"
+    },
+    "tools/terrain/ondemand/processor/test_water_validator.py": {
+      "bytes": 10625,
+      "sha256": "4d4a2264a394633e31d732325ce42f66fcff1eaed36f0a03b54fc6d7f5ceb337"
+    },
+    "tools/terrain/ondemand/processor/water.py": {
+      "bytes": 10595,
+      "sha256": "bb54d8df78caec1025956d319415aa6f439e031ff6b7cc06871bf2104cdaf57e"
+    },
+    "tools/terrain/ondemand/src/appearance.js": {
+      "bytes": 2570,
+      "sha256": "0cd3b9503cd989977285366e7967e69a70af3c009a030c9513e1b1acbe33994f"
+    },
+    "tools/terrain/ondemand/src/contract.js": {
+      "bytes": 9049,
+      "sha256": "a9ff2ff85da2dabb15467ba83148c7341b429f2bcd3dada7192563ef2daf6eab"
+    },
+    "tools/terrain/ondemand/src/handler.js": {
+      "bytes": 1895,
+      "sha256": "4894b5c16f6cbee310570d735574ec6f70882995cfc6c7599343a3989bbd8d71"
+    },
+    "tools/terrain/ondemand/src/index.js": {
+      "bytes": 898,
+      "sha256": "f6915bcb76eb20408fcdc0ffca1dd44d8f4c6ebdb704059a390f80eec33a62ea"
+    },
+    "tools/terrain/ondemand/src/jobs.js": {
+      "bytes": 7124,
+      "sha256": "3528c87061c96e0bac7a36ab970d584b97053e90044cb8438319d4c26eea1eb8"
+    },
+    "tools/terrain/ondemand/src/local.js": {
+      "bytes": 678,
+      "sha256": "671e1c9e47542135bec3d36fb776b523dcb368425d87fb47b11d3aa5fea68874"
+    },
+    "tools/terrain/ondemand/src/processor-response.js": {
+      "bytes": 1534,
+      "sha256": "9a1adbb310e9c2c6a6c5361e10b37e0bb41e58db65de1655835024dbbaba3c9e"
+    },
+    "tools/terrain/ondemand/src/water.js": {
+      "bytes": 2526,
+      "sha256": "1871136b7b3ec6a910db1bd9ad06679e15c3c6b14953ec31a7b2f47906690d85"
+    },
+    "tools/terrain/ondemand/src/worlds.js": {
+      "bytes": 7467,
+      "sha256": "0ab1867efc94449a9850e2a1b3e6efa2032286b43075e5e10ce9ca0e540c172e"
+    },
+    "tools/terrain/ondemand/tests/backend.test.js": {
+      "bytes": 30878,
+      "sha256": "00dd01ac82a9d310eed00331ceea42706552b9ad9148948be4a15e7c91109d1c"
+    },
+    "tools/terrain/ondemand/tests/processor-response.test.js": {
+      "bytes": 2917,
+      "sha256": "ae482e7e57de3e17a41795e50a84d68bb138e6ee80cb0e059f4b2240a2108353"
+    },
+    "tools/terrain/ondemand/wrangler.json": {
+      "bytes": 983,
+      "sha256": "7f81cd5f92ee31ca0275e85dd7535b76516d9ce74bece9177681d3a46c4b912b"
+    },
+    "tools/terrain/ondemand/wrangler.local.json": {
+      "bytes": 440,
+      "sha256": "587a5cf797f19402c7647469888151cacb9b6fa05c64945b2a1bbd69a51c93a6"
+    },
+    "tools/terrain/run_foliage_benchmark.ps1": {
+      "bytes": 1485,
+      "sha256": "24fdc29b9ba59b19839330c5d3ba4ab20e8c33e9319164b1db5ab03c8f62ad3b"
+    },
+    "tools/terrain/start_service.ps1": {
+      "bytes": 1645,
+      "sha256": "80990aa16de8ba61d6a0e6f48462a22e608323abc5fd7d1766a7b5e66eb04d33"
+    },
+    "tools/terrain/sync_foliage_benchmark.ps1": {
+      "bytes": 1934,
+      "sha256": "4db9a462981c4856c660c197958aa6587b15de52e6c8d6c3ebbd5b6942036d57"
+    },
+    "tools/terrain/sync_regional_forests.ps1": {
+      "bytes": 4117,
+      "sha256": "c803e26983e4ce6fbdd5fa440527ff073d54ea0b33f8197a8ed96223b546dff1"
+    },
+    "tools/terrain/test_cloudflare_export.py": {
+      "bytes": 15943,
+      "sha256": "a8594c50c240040441fe975657e8816e55828eb51a41956c212d752d6a9fa430"
+    },
+    "tools/terrain/test_forest_patch.py": {
+      "bytes": 1506,
+      "sha256": "3fcd9bec38e5e328787fe4b39ad9d1b2a2656aca731b08f6c01bef4e02cd4db9"
+    },
+    "tools/terrain/test_forest_region.py": {
+      "bytes": 4023,
+      "sha256": "4c6373b3873066e6e487aa18d7300cf3578581cf1784145cdbef35fee3fc24e5"
+    },
+    "tools/terrain/test_stream_prototype.py": {
+      "bytes": 3009,
+      "sha256": "c2f6c4d7bcb23728816eeec09b822dc1877316a5af3c4d85581a7cf8d14f124b"
+    },
+    "tools/terrain/test_tile_service.py": {
+      "bytes": 5992,
+      "sha256": "0ece693793ca1c142447e24c9a8e84ed30ee22c15bf62e4205b67e82cceccf4c"
+    },
+    "tools/terrain/tile_service.py": {
+      "bytes": 10364,
+      "sha256": "1a9b068bfbc2307176b511e75dcc438e577b207b3396792f48345b92dfba8cee"
+    },
+    "tools/terrain/verify_regional_forest_tiles.ps1": {
+      "bytes": 1449,
+      "sha256": "e6abe7f82f2196f07f0e4a5a5c15e80ce89a07b6efa9946e8dbe680a8c958819"
+    },
+    "tsconfig.json": {
+      "bytes": 512,
+      "sha256": "1e8d24e9dac591e7f55fa859f826b4087943427b2f83c115216a14ce9020a5ec"
+    }
+  }
+}

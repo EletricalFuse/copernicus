@@ -1,0 +1,41 @@
+{
+  "report": "20261009-165954-c4bd903d-5126-43e3-8015-e12c35281ef8.json",
+  "functionalPass": true,
+  "elapsedSeconds": 315.2799159999995,
+  "transitions": {
+    "removedCellsAfterTurn": 8,
+    "disableRestoredTrees": true
+  },
+  "visualValidation": "Pending user inspection in published client while walking through streamed cells",
+  "performanceComparable": false,
+  "performanceReason": "All samples reported unknown focus and approximately 15 FPS; background foliage and mesh creation continued. No speedup conclusion.",
+  "allocationLimitation": "Original pooled models remain allocated for fallback; this stage batches rendering, not initial model allocation.",
+  "clientMessages": 0,
+  "serverMessages": 0,
+  "phases": [
+    {
+      "mode": "Streaming",
+      "cells": 8,
+      "crowns": 553,
+      "meshes": 11,
+      "failures": 0,
+      "queuedCells": 24
+    },
+    {
+      "mode": "Streaming turned",
+      "cells": 7,
+      "crowns": 659,
+      "meshes": 11,
+      "failures": 0,
+      "queuedCells": 25
+    },
+    {
+      "mode": "Trees restored",
+      "cells": 0,
+      "crowns": 0,
+      "meshes": 0,
+      "failures": 0,
+      "queuedCells": 0
+    }
+  ]
+}

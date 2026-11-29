@@ -1,0 +1,38 @@
+{
+  "name": "EarthPrototype",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "EarthShared": { "$path": "ReplicatedStorage/EarthShared" },
+      "Foliage": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "Catalog": { "$path": "ReplicatedStorage/Foliage/Catalog.luau" },
+        "Models": { "$className": "Folder", "$ignoreUnknownInstances": true }
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true,
+      "EarthData": { "$path": "ServerStorage/EarthData" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "EarthServer": { "$path": "ServerScriptService/EarthServer" },
+      "ServerMain": { "$path": "ServerScriptService/ServerMain.server.luau" }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "EarthClient": { "$path": "StarterPlayer/StarterPlayerScripts/EarthClient" },
+        "ClientMain": { "$path": "StarterPlayer/StarterPlayerScripts/ClientMain.client.luau" }
+      }
+    }
+  }
+}
